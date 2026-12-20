@@ -36,6 +36,24 @@ h1,h2{font-family:Fraunces,Georgia,serif;font-weight:800;letter-spacing:-.01em}
 @media(max-width:760px){.kids,.meet{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:420px){.book{grid-template-columns:minmax(0,110px) minmax(0,1fr)}}
 </style>
+<!--lingue-->
+<link rel="alternate" hreflang="it" href="https://lfrmrc-ux.github.io/libri/">
+<link rel="alternate" hreflang="en" href="https://lfrmrc-ux.github.io/en/libri/">
+<link rel="alternate" hreflang="fr" href="https://lfrmrc-ux.github.io/fr/libri/">
+<link rel="alternate" hreflang="es" href="https://lfrmrc-ux.github.io/es/libri/">
+<link rel="alternate" hreflang="pt-BR" href="https://lfrmrc-ux.github.io/pt/libri/">
+<link rel="alternate" hreflang="x-default" href="https://lfrmrc-ux.github.io/libri/">
+<style>
+.langs{display:flex;gap:6px;align-items:center;margin-left:auto}
+.langs a{display:block;line-height:0;padding:3px;border-radius:6px;opacity:.7;transition:opacity .2s,transform .2s}
+.langs a:hover,.langs a:focus-visible{opacity:1;transform:translateY(-1px)}
+.langs a[aria-current]{opacity:1;box-shadow:0 0 0 2px currentColor}
+.langs img{width:28px;height:19px;object-fit:cover;border-radius:3px;box-shadow:0 0 0 1px #00000040}
+.mast .in{position:relative}
+.mast .langs{position:absolute;top:0;right:0}
+@media(max-width:700px){.mast .langs{position:static;justify-content:flex-end;margin:0 0 14px}}
+</style>
+<!--/lingue-->
 </head>
 <body>
 <header class="top"><div class="in">
@@ -43,6 +61,7 @@ h1,h2{font-family:Fraunces,Georgia,serif;font-weight:800;letter-spacing:-.01em}
   <nav class="themes" aria-label="Temi">
     <a href="../formazione/">Formazione</a><a href="../traduzioni/">Traduzioni</a><a href="../giochi/">Giochi</a><a href="../libri/" aria-current="page">Libri</a><a href="../musica/">Musica</a>
   </nav>
+<!--bandiere--><div class="langs" role="navigation" aria-label="Lingua"><a href="../libri/" hreflang="it" lang="it" title="Italiano" aria-current="true"><img src="../flags/it.svg" alt="Italiano" width="28" height="19"></a><a href="../en/libri/" hreflang="en" lang="en" title="English"><img src="../flags/gb.svg" alt="English" width="28" height="19"></a><a href="../fr/libri/" hreflang="fr" lang="fr" title="Français"><img src="../flags/fr.svg" alt="Français" width="28" height="19"></a><a href="../es/libri/" hreflang="es" lang="es" title="Español"><img src="../flags/es.svg" alt="Español" width="28" height="19"></a><a href="../pt/libri/" hreflang="pt-BR" lang="pt-BR" title="Português"><img src="../flags/br.svg" alt="Português" width="28" height="19"></a></div><!--/bandiere-->
 </div></header>
 
 <section class="band hero">
