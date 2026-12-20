@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Libri</title>
+<meta name="claude:search" content="Pagina dei libri di un autore: due libri illustrati per bambini della collana Dove sta… (matematica e fisica) e cinque saggi (numeri primi, geopolitica, discorso emancipatorio, egemonia, coscienza), ognuno con copertina, breve descrizione e collegamento ad Amazon. In apertura le copertine sparse come su un tavolo, su fondo bordeaux.">
+<meta name="description" content="Libri di Luis Fernando Marcelino: «Dove sta la matematica?» e «Dove sta la Fisica?» per bambini e famiglie, e i saggi. Incontri con l'autore nelle scuole e in libreria.">
+<meta property="og:title" content="Libri · MicroBios Co.">
+<meta property="og:description" content="«Dove sta la matematica?», «Dove sta la Fisica?» e i saggi. Incontri con l'autore per scuole e librerie.">
+<meta property="og:url" content="https://lfrmrc-ux.github.io/libri/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://lfrmrc-ux.github.io/og.png">
+<meta property="og:locale" content="it_IT">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;700;800&family=Fraunces:opsz,wght@9..144,600;9..144,800&display=swap">
+<link rel="stylesheet" href="../comune.css">
+<style>
+:root{--c:#5e1f2b;--on:#fbf3ee;--soft:#e4c6c4;--acc:#f0a35e;--accon:#2a1206;--tint:light-dark(#f8efe9,#22181a)}
+h1,h2{font-family:Fraunces,Georgia,serif;font-weight:800;letter-spacing:-.01em}
+.table{position:relative;width:100%;max-width:520px;aspect-ratio:1.1;justify-self:center}
+.table img{position:absolute;width:34%;border-radius:4px;box-shadow:0 14px 30px #0006;transition:transform .4s}
+.table img:hover{transform:translateY(-8px) rotate(0)!important}
+.kids{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.book{display:grid;grid-template-columns:minmax(0,150px) minmax(0,1fr);gap:20px;align-items:start}
+.book img{border-radius:4px;box-shadow:0 8px 20px #0003;width:100%}
+.book h3{font-family:Fraunces,Georgia,serif;font-size:23px;margin-bottom:8px}
+.book .btn{margin-top:6px}
+.essays{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,200px),1fr));gap:22px}
+.essay img{border-radius:4px;box-shadow:0 8px 20px #0003;width:100%;aspect-ratio:1875/2776;object-fit:cover;margin-bottom:12px}
+.essay h3{font-family:Fraunces,Georgia,serif;font-size:19px;margin-bottom:6px}
+.essay p{font-size:15px;color:var(--muted)}
+.essay .btn{min-height:42px;padding:8px 14px;font-size:14.5px}
+.meet{display:grid;grid-template-columns:minmax(0,1.4fr) auto;gap:20px;align-items:center}
+@media(max-width:760px){.kids,.meet{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:420px){.book{grid-template-columns:minmax(0,110px) minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<header class="top"><div class="in">
+  <a class="brand" href="../">MicroBios Co.</a>
+  <nav class="themes" aria-label="Temi">
+    <a href="../formazione/">Formazione</a><a href="../traduzioni/">Traduzioni</a><a href="../giochi/">Giochi</a><a href="../libri/" aria-current="page">Libri</a><a href="../musica/">Musica</a>
+  </nav>
+</div></header>
+
+<section class="band hero">
+  <div class="in">
+    <div>
+      <p class="kicker">Libri · per bambini e saggi</p>
+      <h1>Storie per curiosi, saggi per chi vuole andare a fondo</h1>
+      <p class="lead">La scienza raccontata ai bambini e alle famiglie, e le ricerche dell'autore.</p>
+      <p>I libri per ragazzi sono la base dei laboratori nelle scuole e degli incontri in libreria.</p>
+      <div class="cta">
+        <a class="btn" href="#infanzia">Libri per bambini</a>
+        <a class="btn line" href="#saggi">I saggi</a>
+      </div>
+      <nav class="idx" aria-label="In questa pagina">
+        <a href="#infanzia">Infanzia</a><a href="#saggi">Saggi</a><a href="#incontri">Incontri con l'autore</a>
+      </nav>
+    </div>
+    <div class="table" aria-hidden="true">
+      <img src="img/natura.jpg" alt="" style="left:4%;top:20%;transform:rotate(-14deg)">
+      <img src="img/costante.jpg" alt="" style="left:58%;top:4%;transform:rotate(11deg)">
+      <img src="img/potere.jpg" alt="" style="left:62%;top:46%;transform:rotate(-6deg)">
+      <img src="img/fisica.jpg" alt="" style="left:36%;top:40%;transform:rotate(7deg)">
+      <img src="img/matematica.jpg" alt="" style="left:20%;top:2%;transform:rotate(-3deg)">
+    </div>
+  </div>
+</section>
+
+<section class="band" id="infanzia">
+  <div class="in">
+    <div class="head">
+      <h2>Per bambini e famiglie: la collana «Dove sta…»</h2>
+      <p>Storie illustrate che cercano la scienza nelle cose di tutti i giorni, da leggere insieme. Per bambini curiosi e genitori in viaggio con loro.</p>
+    </div>
+    <div class="kids">
+      <article class="card book">
+        <img src="img/matematica.jpg" alt="Copertina di «Dove sta la matematica?»">
+        <div>
+          <h3>Dove sta la matematica?</h3>
+          <p>33 storie illustrate: la matematica nei girasoli, negli alveari, nella musica.</p>
+          <a class="btn" href="https://www.amazon.it/dp/B0HG6DY4Z5">Su Amazon</a>
+        </div>
+      </article>
+      <article class="card book">
+        <img src="img/fisica.jpg" alt="Copertina di «Dove sta la Fisica?»">
+        <div>
+          <h3>Dove sta la Fisica?</h3>
+          <p>Il secondo volume: 33 oggetti e fenomeni di tutti i giorni, con le storie delle persone che li hanno capiti per primi.</p>
+          <a class="btn" href="https://www.amazon.it/dp/B0HTF8DDQT">Su Amazon</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band alt" id="saggi">
+  <div class="in">
+    <div class="head">
+      <h2>I saggi</h2>
+      <p>Numeri primi, geopolitica, linguaggio politico, coscienza: ricerche personali, scritte per essere verificate.</p>
+    </div>
+    <div class="essays">
+      <article class="essay"><img src="img/costante.jpg" alt="Copertina di «La Costante Marcelino»"><h3>La Costante Marcelino</h3><p>Ricerca sui numeri primi: la costante che dà il titolo al libro, con i calcoli e le verifiche.</p><a class="btn line" href="https://www.amazon.it/s?k=La+Costante+Marcelino">Su Amazon</a></article>
+      <article class="essay"><img src="img/potere.jpg" alt="Copertina di «La Topografia del Potere»"><h3>La Topografia del Potere</h3><p>Geopolitica: una mappa delle strategie delle potenze, con un registro di previsioni da verificare nel tempo.</p><a class="btn line" href="https://www.amazon.it/s?k=La+Topografia+del+Potere+Marcelino">Su Amazon</a></article>
+      <article class="essay"><img src="img/note.jpg" alt="Copertina di «Note sul Discorso Emancipatorio»"><h3>Note sul Discorso Emancipatorio</h3><p>Il linguaggio dei movimenti di emancipazione e il modo in cui costruiscono consenso.</p><a class="btn line" href="https://www.amazon.it/s?k=Note+sul+Discorso+Emancipatorio">Su Amazon</a></article>
+      <article class="essay"><img src="img/geometria.jpg" alt="Copertina di «La Geometria dell'Egemonia»"><h3>Geometria dell'Egemonia</h3><p>Teoria politica: come si forma e come si mantiene l'egemonia.</p><a class="btn line" href="https://www.amazon.it/s?k=Geometria+dell%27Egemonia+Marcelino">Su Amazon</a></article>
+      <article class="essay"><img src="img/natura.jpg" alt="Copertina di «Della Natura Umana»"><h3>Della Natura Umana</h3><p>La coscienza e la natura umana, tra fisica, biologia e filosofia della mente.</p><a class="btn line" href="https://www.amazon.it/s?k=Della+Natura+Umana+Marcelino">Su Amazon</a></article>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="incontri">
+  <div class="in card meet">
+    <div>
+      <h2>Incontri con l'autore</h2>
+      <p style="margin-top:14px">Per scuole, biblioteche e librerie: una lettura animata di «Dove sta la matematica?» o «Dove sta la Fisica?», con giochi e domande dei bambini. Si può abbinare a un laboratorio del Viaggio logico-matematico.</p>
+    </div>
+    <a class="btn" href="mailto:lfrmrc@proton.me?subject=%5BLibri%5D%20Incontro%20con%20l%27autore">Organizza un incontro</a>
+  </div>
+</section>
+
+<footer class="band foot" id="contatti"><div class="in">
+  <div>
+    <p>Per un incontro, una presentazione o una copia per la scuola: scrivimi.</p>
+    <a class="mail" href="mailto:lfrmrc@proton.me?subject=%5BLibri%5D%20Richiesta">lfrmrc@proton.me</a>
+  </div>
+  <div>
+    <small>Luis Fernando Marcelino · Marche, Italia</small>
+  </div>
+</div></footer>
+</body>
+</html>
