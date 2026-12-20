@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Formation et conférences</title>
+<meta name="claude:search" content="Page d'un formateur et vulgarisateur scientifique : le cycle de conférences Scienza da Salotto (24 soirées sur les grands scientifiques, en quatre cycles), la conception de formations sur mesure pour les entreprises avec l'exemple d'une matinée de team building, et un renvoi vers les ateliers de mathématiques pour les écoles. En ouverture, une constellation de points reliés sur fond bleu nuit.">
+<meta name="description" content="Scienza da Salotto (La science au salon) : 24 soirées sur les grands scientifiques. Formations en entreprise conçues sur mesure. Ateliers de mathématiques pour les écoles.">
+<meta property="og:title" content="Formation et conférences · MicroBios Co.">
+<meta property="og:description" content="Scienza da Salotto, 24 soirées sur les grands scientifiques ; formations sur mesure pour organismes et entreprises ; ateliers pour les écoles.">
+<meta property="og:url" content="https://lfrmrc-ux.github.io/fr/formazione/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://lfrmrc-ux.github.io/og.png">
+<meta property="og:locale" content="fr_FR">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;700;800&display=swap">
+<link rel="stylesheet" href="../../comune.css">
+<style>
+:root{--c:#16224a;--on:#f3f5fc;--soft:#bcc6e6;--acc:#f2b632;--accon:#1a1a1a;--tint:light-dark(#eef1fa,#181d2e)}
+h1,h2{font-weight:800;letter-spacing:-.02em}
+.cycle{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.cyc{border-radius:14px;overflow:hidden;border:1px solid var(--line);background:var(--card)}
+.cyc h3{padding:14px 16px;color:#fff}
+.cyc ol{margin:0;padding:12px 16px 16px 36px}
+.cyc li{padding:3px 0}
+.cyc .open{margin:12px 16px 0;font-weight:700;color:var(--muted);font-size:14.5px}
+.cyc ol{padding-top:4px}
+.plan{list-style:none;margin:0;padding:0}
+.plan li{display:grid;grid-template-columns:4.6em minmax(0,1fr);gap:14px;padding:12px 0;border-top:1px solid var(--line)}
+.plan time{font-weight:800;font-size:20px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.plan span{color:var(--muted);font-size:15px;display:block}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,4vw,56px);align-items:start}
+.kolb{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:18px 0}
+.kolb div{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 10px;text-align:center;font-weight:800}
+.kolb small{display:block;font-weight:400;color:var(--muted);font-size:13.5px}
+.school{display:grid;grid-template-columns:minmax(0,1.4fr) auto;gap:20px;align-items:center;background:var(--c);color:var(--on);border-radius:18px;padding:clamp(22px,3vw,36px)}
+.school p{color:var(--soft)}
+@media(max-width:900px){.cycle{grid-template-columns:repeat(2,minmax(0,1fr))}.two,.school{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){.cycle,.kolb{grid-template-columns:repeat(2,minmax(0,1fr))}.cycle{grid-template-columns:minmax(0,1fr)}}
+</style>
+<!--lingue-->
+<link rel="alternate" hreflang="it" href="https://lfrmrc-ux.github.io/formazione/">
+<link rel="alternate" hreflang="en" href="https://lfrmrc-ux.github.io/en/formazione/">
+<link rel="alternate" hreflang="fr" href="https://lfrmrc-ux.github.io/fr/formazione/">
+<link rel="alternate" hreflang="es" href="https://lfrmrc-ux.github.io/es/formazione/">
+<link rel="alternate" hreflang="pt-BR" href="https://lfrmrc-ux.github.io/pt/formazione/">
+<link rel="alternate" hreflang="x-default" href="https://lfrmrc-ux.github.io/formazione/">
+<style>
+.langs{display:flex;gap:6px;align-items:center;margin-left:auto}
+.langs a{display:block;line-height:0;padding:3px;border-radius:6px;opacity:.7;transition:opacity .2s,transform .2s}
+.langs a:hover,.langs a:focus-visible{opacity:1;transform:translateY(-1px)}
+.langs a[aria-current]{opacity:1;box-shadow:0 0 0 2px currentColor}
+.langs img{width:28px;height:19px;object-fit:cover;border-radius:3px;box-shadow:0 0 0 1px #00000040}
+.mast .in{position:relative}
+.mast .langs{position:absolute;top:0;right:0}
+@media(max-width:700px){.mast .langs{position:static;justify-content:flex-end;margin:0 0 14px}}
+</style>
+<!--/lingue-->
+</head>
+<body>
+<header class="top"><div class="in">
+  <a class="brand" href="../">MicroBios Co.</a>
+  <nav class="themes" aria-label="Thèmes">
+    <a href="../formazione/" aria-current="page">Formation</a><a href="../traduzioni/">Traductions</a><a href="../giochi/">Jeux</a><a href="../libri/">Livres</a><a href="../musica/">Musique</a>
+  </nav>
+<!--bandiere--><div class="langs" role="navigation" aria-label="Langue"><a href="../../formazione/" hreflang="it" lang="it" title="Italiano"><img src="../../flags/it.svg" alt="Italiano" width="28" height="19"></a><a href="../../en/formazione/" hreflang="en" lang="en" title="English"><img src="../../flags/gb.svg" alt="English" width="28" height="19"></a><a href="../../fr/formazione/" hreflang="fr" lang="fr" title="Français" aria-current="true"><img src="../../flags/fr.svg" alt="Français" width="28" height="19"></a><a href="../../es/formazione/" hreflang="es" lang="es" title="Español"><img src="../../flags/es.svg" alt="Español" width="28" height="19"></a><a href="../../pt/formazione/" hreflang="pt-BR" lang="pt-BR" title="Português"><img src="../../flags/br.svg" alt="Português" width="28" height="19"></a></div><!--/bandiere-->
+</div></header>
+
+<section class="band hero">
+  <div class="in">
+    <div>
+      <p class="kicker">Formation · conférences, cours, écoles</p>
+      <h1>Comprendre en faisant, bien raconter</h1>
+      <p class="lead">Des soirées de science pour tous et des formations conçues sur mesure, prêtes à animer.</p>
+      <p>Pour les bibliothèques, les communes et les associations ; pour les organismes de formation et les entreprises ; pour les écoles.</p>
+      <div class="cta">
+        <a class="btn" href="#conferenze">Les conférences</a>
+        <a class="btn line" href="#aziende">Formation en entreprise</a>
+      </div>
+      <nav class="idx" aria-label="Sur cette page">
+        <a href="#conferenze">Scienza da Salotto</a><a href="#aziende">Entreprises</a><a href="#scuole">Écoles</a><a href="#esperienza">Expérience</a>
+      </nav>
+    </div>
+    <svg class="pic" id="sky" viewBox="0 0 440 380" role="img" aria-label="Une constellation : des points lumineux reliés par des lignes, comme des idées qui se rejoignent"></svg>
+  </div>
+</section>
+
+<section class="band" id="conferenze">
+  <div class="in">
+    <div class="head">
+      <h2>Scienza da Salotto (La science au salon) : 24 soirées sur les grands scientifiques</h2>
+      <div>
+        <p>Des interventions d'une heure, illustrées, pour un public curieux et sans prérequis. Chaque soirée raconte une personne, le problème qu'elle avait devant elle et l'idée qui a changé le monde. Quatre cycles, chacun ouvert par une soirée sur l'histoire de sa discipline.</p>
+        <p class="for">Pour : bibliothèques et communes, universités du temps libre et du troisième âge, associations culturelles, festivals, écoles.</p>
+      </div>
+    </div>
+    <div class="cycle" id="cyc"></div>
+    <p class="for" style="margin-top:16px">On peut réserver une soirée, un cycle entier ou une sélection sur mesure.</p>
+    <p style="margin-top:18px"><a class="btn" href="mailto:lfrmrc@proton.me?subject=%5BConferenze%5D%20Scienza%20da%20Salotto">Réserver une soirée</a></p>
+  </div>
+</section>
+
+<section class="band alt" id="aziende">
+  <div class="in two">
+    <div>
+      <h2>Formation en entreprise : des cours conçus sur mesure</h2>
+      <p style="margin-top:16px">Je conçois des formations complètes pour les organismes de formation, les consultants et les entreprises : objectifs, déroulé minuté, activités, supports, matériel pour le formateur. La théorie naît de l'expérience, selon le cycle de Kolb.</p>
+      <div class="kolb" aria-label="Le cycle de Kolb en quatre étapes">
+        <div>Faire<small>l'expérience</small></div><div>Observer<small>ce qui s'est passé</small></div><div>Comprendre<small>le concept</small></div><div>Appliquer<small>au travail</small></div>
+      </div>
+      <p class="for">Pour : organismes de formation, formateurs, services du personnel. Thèmes : team building, résolution de problèmes, communication, autoédition.</p>
+      <p style="margin-top:18px"><a class="btn" href="mailto:lfrmrc@proton.me?subject=%5BFormazione%5D%20Progettazione%20di%20un%20corso">Parlons de votre formation</a></p>
+    </div>
+    <div class="card">
+      <h3 style="margin-bottom:6px">Exemple : team building et résolution de problèmes « en mouvement »</h3>
+      <p class="for">Une matinée pour 100 salariés d'une chaîne de salles de sport, 10 équipes mêlant les différents postes.</p>
+      <ol class="plan" id="plan"></ol>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="scuole">
+  <div class="in school">
+    <div>
+      <h2>Pour les écoles : Voyage logico-mathématique</h2>
+      <p style="margin-top:14px">Des ateliers avec des jeux logico-mathématiques de différentes cultures, de l'origami et des mathématiques récréatives, pour le primaire, le collège et le lycée. Le projet complet se trouve sur la page des jeux, avec les jeux utilisés en classe.</p>
+    </div>
+    <a class="btn" href="../giochi/#scuole">Le projet pour les écoles</a>
+  </div>
+</section>
+
+<section class="band alt" id="esperienza">
+  <div class="in head" style="margin-bottom:0">
+    <h2>Expérience</h2>
+    <ul class="grid" style="list-style:none;margin:0;padding:0">
+      <li class="card">Formateur en entreprise en collaboration avec Oltremeta, Civitanova Marche, depuis 2013</li>
+      <li class="card">Formateur dans des projets européens Jeunesse en action et Erasmus+ (2011–2015), avec un profil sur <a href="https://trainers.salto-youth.net/luis-fernando-marcelino/">SALTO-Youth Trainers Online</a></li>
+      <li class="card">Tuteur du module PON FSE+ « Matematicando » (projet scolaire financé par l'UE), IC Federico II de Jesi, 2026</li>
+      <li class="card">Master ASVI en gestion de projet pour la coopération internationale, 1050 heures</li>
+    </ul>
+  </div>
+</section>
+
+<footer class="band foot" id="contatti"><div class="in">
+  <div>
+    <p>Pour une soirée, un cycle ou une formation : dites-moi ce dont vous avez besoin, je vous réponds avec délais et tarifs.</p>
+    <a class="mail" href="mailto:lfrmrc@proton.me?subject=%5BFormazione%5D%20Richiesta">lfrmrc@proton.me</a>
+  </div>
+  <div>
+    <small>Luis Fernando Marcelino · Marches, Italie</small>
+  </div>
+  <div class="social" aria-label="Suivez-moi"><span>Suivez-moi</span><a href="https://whatsapp.com/channel/0029Vb9EhzC5kg70q8At2Z08" rel="me noopener" target="_blank">Chaîne WhatsApp</a><a href="https://www.facebook.com/profile.php?id=61596018432022" rel="me noopener" target="_blank">Facebook</a><a href="https://www.instagram.com/ferdi_marcelino/" rel="me noopener" target="_blank">Instagram</a><a href="https://www.linkedin.com/in/fernandomarcelino/" rel="me noopener" target="_blank">LinkedIn</a><a href="https://www.youtube.com/@fernandomarcelino147" rel="me noopener" target="_blank">YouTube</a><a href="https://fernando-marcelino.itch.io/" rel="me noopener" target="_blank">Jeux sur itch.io</a></div>
+</div></footer>
+
+<script>
+{
+  const cyc = [['Mathématiques','#1f6b52','Histoire des mathématiques',['Euclide','Archimède','al-Khwārizmī','Euler','Gauss']],['Physique','#1f4f8a','Histoire de la physique',['Galilée','Newton','Faraday','Einstein','Marie Curie']],['Biologie','#6a5a12','Histoire de la biologie',['Darwin','Mendel','Pasteur','Fleming','Rosalind Franklin']],['Chimie','#8a2f1c','Histoire de la chimie',['Lavoisier','Mendeleïev','Haber','Natta','Dorothy Hodgkin']]];
+  document.getElementById('cyc').innerHTML = cyc.map(c => `<div class="cyc"><h3 style="background:${c[1]}">${c[0]}</h3><p class="open">Ouverture : ${c[2]}</p><ol>${c[3].map(n => `<li>${n}</li>`).join('')}</ol></div>`).join('');
+
+  const plan = [['9:00','Ouverture','Sociogramme en mouvement, le contrat de groupe'],['9:30','Confiance et communication','Champ de mines en binôme, des consignes claires'],['10:15','Coordination et rôles','Le bâton léger, les phases du groupe'],['11:20','Résolution de problèmes en ateliers','Cinq épreuves en rotation, quatre étapes pour résoudre'],['12:10','Défi collectif','Dix équipes, un seul résultat'],['12:40','Transfert','Du jeu à un vrai problème du travail']];
+  document.getElementById('plan').innerHTML = plan.map(r => `<li><time>${r[0]}</time><div><b>${r[1]}</b><span>${r[2]}</span></div></li>`).join('');
+
+  // constellation : points fixes, lignes qui s'allument l'une après l'autre
+  const P = [[60,300],[110,210],[180,250],[150,120],[240,160],[300,80],[330,210],[390,140],[260,300],[380,300],[210,60]];
+  const E = [[0,1],[1,2],[1,3],[3,4],[2,4],[4,5],[4,6],[5,7],[6,7],[2,8],[8,6],[6,9],[3,10],[10,5]];
+  const ns = 'http://www.w3.org/2000/svg', sky = document.getElementById('sky');
+  for (let i = 0; i < 70; i++) { const c = document.createElementNS(ns,'circle'); c.setAttribute('cx', (i*137.5)%440); c.setAttribute('cy', (i*89.3)%380); c.setAttribute('r', i%5 ? .9 : 1.5); c.setAttribute('fill','#8796c8'); sky.append(c); }
+  const lines = E.map(([a,b]) => { const l = document.createElementNS(ns,'line'); l.setAttribute('x1',P[a][0]); l.setAttribute('y1',P[a][1]); l.setAttribute('x2',P[b][0]); l.setAttribute('y2',P[b][1]); l.setAttribute('stroke','#f2b632'); l.setAttribute('stroke-width','2'); l.setAttribute('stroke-linecap','round'); const len = Math.hypot(P[a][0]-P[b][0], P[a][1]-P[b][1]); l.style.strokeDasharray = len; l.style.strokeDashoffset = len; l.style.transition = 'stroke-dashoffset .9s ease'; sky.append(l); return l; });
+  P.forEach(([x,y],i) => { const g = document.createElementNS(ns,'circle'); g.setAttribute('cx',x); g.setAttribute('cy',y); g.setAttribute('r', i===4 ? 11 : 7); g.setAttribute('fill', i===4 ? '#f2b632' : '#ffffff'); sky.append(g); });
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  lines.forEach((l,i) => still ? (l.style.strokeDashoffset = 0) : setTimeout(() => l.style.strokeDashoffset = 0, 300 + i*180));
+}
+</script>
+</body>
+</html>
