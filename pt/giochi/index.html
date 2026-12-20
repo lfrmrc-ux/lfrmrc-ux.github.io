@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Jogos inteligentes</title>
 <meta name="claude:search" content="Página «Jogos inteligentes» que apresenta os jogos de tabuleiro e os quebra-cabeças da Populus Ludi, divididos em jogos autorais e jogos históricos, com ícones, regras resumidas e botões para jogar no navegador ou baixar o app. Na abertura, uma cabeça de perfil com uma rede de peças coloridas dentro; seção para as escolas com oficinas de matemática por meio de jogos. Catálogo de jogos, vitrine, site de serviços.">
-<meta name="description" content="Jogos de tabuleiro e quebra-cabeças para treinar o raciocínio: seis jogos autorais e três jogos históricos, no navegador e no celular. Oficinas de matemática por meio de jogos para as escolas.">
+<meta name="description" content="Jogos de tabuleiro e quebra-cabeças para treinar o raciocínio: seis jogos autorais e seis jogos históricos, no navegador e no celular. Oficinas de matemática por meio de jogos para as escolas.">
 <meta property="og:title" content="Jogos inteligentes · MicroBios Co.">
 <meta property="og:description" content="Jogos autorais e jogos históricos, de tabuleiro e quebra-cabeças: no navegador, no celular e em sala de aula.">
 <meta property="og:url" content="https://lfrmrc-ux.github.io/pt/giochi/">
@@ -144,14 +144,14 @@ footer a{color:var(--woodink);font-weight:700}
       <p class="who">Populus Ludi — Think ahead</p>
       <h1>Jogos inteligentes</h1>
       <p class="lead">Jogos para treinar a mente</p>
-      <p>Seis jogos autorais e três jogos históricos, para jogar no tabuleiro, no navegador e no celular: contra o computador, a dois na mesma tela ou sozinho. As regras estão dentro de cada jogo, em italiano, português, inglês e espanhol.</p>
+      <p>Seis jogos autorais e seis jogos históricos, para jogar no tabuleiro, no navegador e no celular: contra o computador, a dois na mesma tela ou sozinho. As regras estão dentro de cada jogo, em italiano, português, inglês e espanhol.</p>
       <div class="cta">
         <a class="btn red" href="https://play.google.com/store/apps/details?id=io.github.populusludi.app"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 2.8v18.4c0 .5.5.8 1 .6l15.6-8.9c.5-.3.5-1 0-1.3L5 2.2c-.5-.2-1 .1-1 .6z"/></svg>O app no Google Play</a>
         <a class="btn line" href="#scuole">Oficinas para escolas</a>
       </div>
       <nav class="idx" aria-label="Nesta página" style="position:static;background:none;border:0;padding:0"><a href="#autore">Jogos autorais</a><a href="#storici">Jogos históricos</a><a href="#scuole">Para as escolas</a><a href="#contatti">Contato</a></nav>
       <div class="facts">
-        <div><strong>9</strong>jogos</div>
+        <div><strong>12</strong>jogos</div>
         <div><strong>4</strong>idiomas</div>
         <div><strong>1–4</strong>jogadores</div>
       </div>
@@ -193,9 +193,9 @@ footer a{color:var(--woodink);font-weight:700}
       </div>
       <p>Clássicos do raciocínio, refeitos em versão digital com o mesmo cuidado dos jogos autorais: computador em três níveis, dicas e regras em quatro idiomas.</p>
     </div>
-    <div class="kind">Jogos de tabuleiro <small>2 jogos</small></div>
+    <div class="kind">Jogos de tabuleiro <small>3 jogos</small></div>
     <div class="grid" id="storici-tavolo"></div>
-    <div class="kind">Quebra-cabeças <small>1 jogo</small></div>
+    <div class="kind">Quebra-cabeças <small>3 jogos</small></div>
     <div class="grid" id="storici-rompicapi"></div>
   </div>
 </section>
@@ -264,7 +264,10 @@ footer a{color:var(--woodink);font-weight:700}
     ['autore-rompicapi', 'transporte', 'Travessia', '1 ou 2 jogadores, cooperativo', 'O problema de Lucas no hexágono: claras e escuras trocam de lugar, um movimento por vez.', 'travessia'],
     ['storici-tavolo', 'nim', 'Nim', '2 jogadores ou contra o computador', 'O triângulo de 15 pinos: tire quantos quiser de uma fileira, desde que vizinhos. Quem tirar o último perde.', 'nim'],
     ['storici-tavolo', 'trappola', 'Trappola', '2 jogadores ou contra o computador', 'Três soldados contra um oficial: os soldados só avançam, o oficial precisa escapar e chegar à ponta deles.', 'trappola'],
+    ['storici-tavolo', 'fanorona', 'Fanorona', '2 jogadores ou contra o computador', 'De Madagascar: captura-se aproximando-se ou afastando-se de uma fila de peças, até várias vezes seguidas.', 'fanorona'],
     ['storici-rompicapi', 'senha', 'Senha 4 Cores', '1 ou 2 jogadores ou contra o computador', 'Dezoito peças em quatro cores na base quadrada, sem que duas da mesma cor se toquem.', 'senha-4-cores'],
+    ['storici-rompicapi', 'pentalfa', 'Pentalfa', '1 jogador', 'A estrela de cinco pontas: conte três furos em linha e coloque as nove peças, deixando só um livre.', 'pentalfa'],
+    ['storici-rompicapi', 'hexagon', 'Hexagon', '1 jogador', 'Sete hexágonos com os números de 0 a 5: gire-os até que todos os lados que se tocam tenham o mesmo número.', 'hexagon'],
   ];
   const playIco = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 2.8v18.4c0 .5.5.8 1 .6l15.6-8.9c.5-.3.5-1 0-1.3L5 2.2c-.5-.2-1 .1-1 .6z"/></svg>';
   const webIco = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M10 8.5v7l6-3.5z" fill="currentColor" stroke="none"/></svg>';
