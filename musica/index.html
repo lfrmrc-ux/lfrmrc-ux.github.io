@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Musica: acustica e strumenti</title>
+<meta name="claude:search" content="Pagina di servizi per la musica: progetto del trattamento acustico di sale prove, studi e locali, con il caso di una sala da 84 metri cubi e il grafico del tempo di riverberazione prima e dopo; e un progetto di design di una chitarra elettrica in cerca di un costruttore. In apertura la sezione di una stanza con raggi sonori che rimbalzano tra pannelli e trappole per i bassi, su fondo grafite con arancio.">
+<meta name="description" content="Trattamento acustico di sale prove, studi di registrazione e locali: misure, calcolo del tempo di riverberazione, progetto di pannelli e trappole. Design di strumenti musicali.">
+<meta property="og:title" content="Musica: acustica e strumenti · MicroBios Co.">
+<meta property="og:description" content="Una sala prove che suona come deve: misure, calcolo, progetto del trattamento acustico. E una chitarra elettrica nata da una forma naturale.">
+<meta property="og:url" content="https://lfrmrc-ux.github.io/musica/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://lfrmrc-ux.github.io/og.png">
+<meta property="og:locale" content="it_IT">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;700;800&display=swap">
+<link rel="stylesheet" href="../comune.css">
+<style>
+:root{--c:#1d2126;--on:#f4f1ec;--soft:#c2bdb4;--acc:#ff8a3d;--accon:#1d1108;--tint:light-dark(#f4f0ea,#1d1c1a)}
+h1,h2{font-weight:800;letter-spacing:-.02em}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,4vw,56px);align-items:start}
+.bars{display:grid;gap:14px;margin-top:8px}
+.bar .lab{display:flex;justify-content:space-between;gap:12px;font-size:15px;margin-bottom:6px}
+.bar .lab b{white-space:nowrap}
+.track{height:30px;background:var(--tint);border-radius:6px;position:relative}
+.fill{height:100%;border-radius:6px;background:#8b8680}
+.fill.good{background:var(--acc)}
+.goal{position:absolute;top:-6px;bottom:-6px;border-left:2px dashed var(--ink)}
+.note{font-size:14px;color:var(--muted);margin-top:12px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:14px;counter-reset:s;margin:0;padding:0;list-style:none}
+.steps li{counter-increment:s;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--c);color:var(--acc);font-weight:800;margin-bottom:10px}
+.steps b{display:block;margin-bottom:4px}
+.steps span{color:var(--muted);font-size:15px}
+.dark{background:#2b3037;color:var(--on)}
+.dark p{color:var(--soft)}
+.dark .for{color:var(--soft)}
+.ray{fill:none;stroke:#ff8a3d;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+@media(max-width:820px){.two{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<header class="top"><div class="in">
+  <a class="brand" href="../">MicroBios Co.</a>
+  <nav class="themes" aria-label="Temi">
+    <a href="../formazione/">Formazione</a><a href="../traduzioni/">Traduzioni</a><a href="../giochi/">Giochi</a><a href="../libri/">Libri</a><a href="../musica/" aria-current="page">Musica</a>
+  </nav>
+</div></header>
+
+<section class="band hero">
+  <div class="in">
+    <div>
+      <p class="kicker">Musica · acustica e design di strumenti</p>
+      <h1>Una sala prove che suona come deve</h1>
+      <p class="lead">Misure, calcolo e progetto del trattamento acustico, banda per banda.</p>
+      <p>Perfezionamento in Ingegneria applicata agli strumenti musicali all'Università Politecnica delle Marche.</p>
+      <div class="cta">
+        <a class="btn" href="#acustica">Trattamento acustico</a>
+        <a class="btn line" href="#design">Design di strumenti</a>
+      </div>
+      <nav class="idx" aria-label="In questa pagina">
+        <a href="#acustica">Acustica</a><a href="#caso">Un caso</a><a href="#come">Come lavoro</a><a href="#design">Design</a>
+      </nav>
+    </div>
+    <svg class="pic" viewBox="0 0 440 340" role="img" aria-label="Sezione di una stanza: un raggio sonoro parte da un altoparlante e rimbalza tra pareti, trappole per i bassi negli spigoli e isole al soffitto">
+      <rect x="20" y="30" width="400" height="280" rx="6" fill="none" stroke="#5b6068" stroke-width="3"/>
+      <g fill="#3a3f46"><path d="M23 33h56L23 89z"/><path d="M417 33h-56l56 56z"/><path d="M23 307h56L23 251z"/><path d="M417 307h-56l56-56z"/></g>
+      <g fill="#c2bdb4"><rect x="120" y="60" width="80" height="10" rx="3"/><rect x="240" y="60" width="80" height="10" rx="3"/></g>
+      <g stroke="#7d828a" stroke-width="2"><line x1="160" y1="33" x2="160" y2="60"/><line x1="280" y1="33" x2="280" y2="60"/></g>
+      <g fill="#c2bdb4"><rect x="23" y="140" width="10" height="70" rx="3"/><rect x="407" y="140" width="10" height="70" rx="3"/></g>
+      <rect x="60" y="240" width="34" height="56" rx="4" fill="#4a4f57"/><circle cx="77" cy="258" r="8" fill="#1d2126"/><circle cx="77" cy="281" r="11" fill="#1d2126"/>
+      <path id="ray" class="ray" d="M95 262 L240 70 L407 175 L250 307 L33 175 L160 70"/>
+      <g fill="none" stroke="#ff8a3d" stroke-width="1.6" opacity=".55"><path d="M104 256a12 12 0 0 0 0-14"/><path d="M110 262a20 20 0 0 0 0-26"/></g>
+      <circle cx="330" cy="255" r="16" fill="#f4f1ec"/><path d="M322 285c0-14 16-14 16 0z" fill="#f4f1ec"/>
+      <text x="220" y="330" text-anchor="middle" font-family="Hanken Grotesk, sans-serif" font-size="12.5" fill="#c2bdb4">trappole negli spigoli · isole al soffitto · pannelli a parete</text>
+    </svg>
+  </div>
+</section>
+
+<section class="band" id="acustica">
+  <div class="in head" style="margin-bottom:0">
+    <h2>Trattamento acustico</h2>
+    <div>
+      <p>Progetto il trattamento acustico interno di sale prove, studi di registrazione, home studio e locali: misure della stanza, calcolo del tempo di riverberazione banda per banda, scelta e posizione di trappole per i bassi, pannelli e isole a soffitto.</p>
+      <p class="for">Per: musicisti, scuole di musica, studi, locali con musica dal vivo.</p>
+      <span class="tag">Sale prove</span><span class="tag">Studi di registrazione</span><span class="tag">Home studio</span><span class="tag">Locali</span><span class="tag">Scuole di musica</span>
+    </div>
+  </div>
+</section>
+
+<section class="band alt" id="caso">
+  <div class="in two">
+    <div>
+      <h2>Un caso: sala da 84 m³</h2>
+      <p style="margin-top:14px">Tempo di riverberazione (T60, formula di Sabine): quanto dura il suono nella stanza dopo che lo strumento ha smesso. La linea tratteggiata è l'obiettivo per una sala prove, 0,5 secondi.</p>
+      <p class="for">Progetto: 8 trappole per i bassi negli spigoli, 11 m² di isole a soffitto, 6 m² di pannelli a parete.</p>
+    </div>
+    <div class="card">
+      <div class="bars" id="bars"></div>
+      <p class="note">Valori calcolati sulle misure della stanza.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="come">
+  <div class="in">
+    <div class="head">
+      <h2>Come lavoro</h2>
+      <p>Prima i numeri, poi i materiali: ogni pannello ha un motivo e un posto.</p>
+    </div>
+    <ol class="steps">
+      <li><b>Sopralluogo</b><span>Misure della stanza, materiali, uso della sala.</span></li>
+      <li><b>Calcolo</b><span>Tempo di riverberazione banda per banda, com'è e come deve essere.</span></li>
+      <li><b>Progetto</b><span>Trappole, pannelli e isole: quanti, quali, dove.</span></li>
+      <li><b>Verifica</b><span>Il risultato atteso, confrontato con l'obiettivo.</span></li>
+    </ol>
+    <p style="margin-top:22px"><a class="btn" href="mailto:lfrmrc@proton.me?subject=%5BAcustica%5D%20Trattamento%20di%20una%20sala">Chiedi un sopralluogo</a></p>
+  </div>
+</section>
+
+<section class="band dark" id="design">
+  <div class="in head" style="margin-bottom:0">
+    <div>
+      <p class="kicker" style="color:var(--acc)">Design di strumenti</p>
+      <h2>Una chitarra elettrica nata da una forma naturale</h2>
+    </div>
+    <div>
+      <p>Un progetto di design per una chitarra solid-body, sviluppato all'Università Politecnica delle Marche e rivisto nel 2026: contorno del corpo generato da una regola matematica, massa e baricentro calcolati, bilanciamento in tracolla verificato con il calcolo.</p>
+      <p class="for">Cerco un costruttore o un laboratorio di liuteria per realizzare insieme il primo prototipo. La presentazione completa è riservata e si condivide su richiesta.</p>
+      <a class="btn" href="mailto:lfrmrc@proton.me?subject=%5BDesign%5D%20Progetto%20chitarra">Chiedi la presentazione</a>
+    </div>
+  </div>
+</section>
+
+<footer class="band foot" id="contatti"><div class="in">
+  <div>
+    <p>Raccontami la tua sala o il tuo progetto: rispondo con tempi e costi.</p>
+    <a class="mail" href="mailto:lfrmrc@proton.me?subject=%5BMusica%5D%20Richiesta">lfrmrc@proton.me</a>
+  </div>
+  <div>
+    <small>Luis Fernando Marcelino · Marche, Italia</small>
+  </div>
+</div></footer>
+
+<script>
+{
+  const bars = [['Stanza com\'era (stima di calcolo)',3.0,'circa 3 s',''],['Con il trattamento previsto nel 2020, ai bassi',0.83,'0,83 s',''],['Con il nuovo progetto',0.56,'0,46–0,56 s','good']], max = 3.2;
+  document.getElementById('bars').innerHTML = bars.map(b => `<div class="bar"><div class="lab"><span>${b[0]}</span><b>${b[2]}</b></div><div class="track"><div class="fill ${b[3]}" style="width:${b[1]/max*100}%"></div><div class="goal" style="left:${0.5/max*100}%"></div></div></div>`).join('');
+  const r = document.getElementById('ray'), L = r.getTotalLength();
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    r.style.strokeDasharray = L; r.style.strokeDashoffset = L;
+    r.animate([{ strokeDashoffset: L, opacity: 1 }, { strokeDashoffset: 0, opacity: 1 }, { strokeDashoffset: 0, opacity: .15 }], { duration: 4200, iterations: Infinity, easing: 'ease-in-out' });
+  }
+}
+</script>
+</body>
+</html>
