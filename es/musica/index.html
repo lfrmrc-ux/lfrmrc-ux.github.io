@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Música: acústica e instrumentos</title>
+<meta name="claude:search" content="Página de servicios para la música: proyecto de acondicionamiento acústico de salas de ensayo, estudios y locales, con el caso de una sala de 84 metros cúbicos y el gráfico del tiempo de reverberación antes y después; y un proyecto de diseño de una guitarra eléctrica que busca un constructor. Al principio la sección de una habitación con rayos sonoros que rebotan entre paneles y trampas de graves, sobre fondo grafito con naranja.">
+<meta name="description" content="Acondicionamiento acústico de salas de ensayo, estudios de grabación y locales: mediciones, cálculo del tiempo de reverberación, proyecto de paneles y trampas. Diseño de instrumentos musicales.">
+<meta property="og:title" content="Música: acústica e instrumentos · MicroBios Co.">
+<meta property="og:description" content="Una sala de ensayo que suena como debe: mediciones, cálculo, proyecto del acondicionamiento acústico. Y una guitarra eléctrica nacida de una forma natural.">
+<meta property="og:url" content="https://lfrmrc-ux.github.io/es/musica/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://lfrmrc-ux.github.io/og.png">
+<meta property="og:locale" content="es_ES">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;700;800&display=swap">
+<link rel="stylesheet" href="../../comune.css">
+<style>
+:root{--c:#1d2126;--on:#f4f1ec;--soft:#c2bdb4;--acc:#ff8a3d;--accon:#1d1108;--tint:light-dark(#f4f0ea,#1d1c1a)}
+h1,h2{font-weight:800;letter-spacing:-.02em}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,4vw,56px);align-items:start}
+.bars{display:grid;gap:14px;margin-top:8px}
+.bar .lab{display:flex;justify-content:space-between;gap:12px;font-size:15px;margin-bottom:6px}
+.bar .lab b{white-space:nowrap}
+.track{height:30px;background:var(--tint);border-radius:6px;position:relative}
+.fill{height:100%;border-radius:6px;background:#8b8680}
+.fill.good{background:var(--acc)}
+.goal{position:absolute;top:-6px;bottom:-6px;border-left:2px dashed var(--ink)}
+.note{font-size:14px;color:var(--muted);margin-top:12px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:14px;counter-reset:s;margin:0;padding:0;list-style:none}
+.steps li{counter-increment:s;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--c);color:var(--acc);font-weight:800;margin-bottom:10px}
+.steps b{display:block;margin-bottom:4px}
+.steps span{color:var(--muted);font-size:15px}
+.dark{background:#2b3037;color:var(--on)}
+.dark p{color:var(--soft)}
+.dark .for{color:var(--soft)}
+.ray{fill:none;stroke:#ff8a3d;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+@media(max-width:820px){.two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<!--lingue-->
+<link rel="alternate" hreflang="it" href="https://lfrmrc-ux.github.io/musica/">
+<link rel="alternate" hreflang="en" href="https://lfrmrc-ux.github.io/en/musica/">
+<link rel="alternate" hreflang="fr" href="https://lfrmrc-ux.github.io/fr/musica/">
+<link rel="alternate" hreflang="es" href="https://lfrmrc-ux.github.io/es/musica/">
+<link rel="alternate" hreflang="pt-BR" href="https://lfrmrc-ux.github.io/pt/musica/">
+<link rel="alternate" hreflang="x-default" href="https://lfrmrc-ux.github.io/musica/">
+<style>
+.langs{display:flex;gap:6px;align-items:center;margin-left:auto}
+.langs a{display:block;line-height:0;padding:3px;border-radius:6px;opacity:.7;transition:opacity .2s,transform .2s}
+.langs a:hover,.langs a:focus-visible{opacity:1;transform:translateY(-1px)}
+.langs a[aria-current]{opacity:1;box-shadow:0 0 0 2px currentColor}
+.langs img{width:28px;height:19px;object-fit:cover;border-radius:3px;box-shadow:0 0 0 1px #00000040}
+.mast .in{position:relative}
+.mast .langs{position:absolute;top:0;right:0}
+@media(max-width:700px){.mast .langs{position:static;justify-content:flex-end;margin:0 0 14px}}
+</style>
+<!--/lingue-->
+</head>
+<body>
+<header class="top"><div class="in">
+  <a class="brand" href="../">MicroBios Co.</a>
+  <nav class="themes" aria-label="Temas">
+    <a href="../formazione/">Formación</a><a href="../traduzioni/">Traducciones</a><a href="../giochi/">Juegos</a><a href="../libri/">Libros</a><a href="../musica/" aria-current="page">Música</a>
+  </nav>
+<!--bandiere--><div class="langs" role="navigation" aria-label="Idioma"><a href="../../musica/" hreflang="it" lang="it" title="Italiano"><img src="../../flags/it.svg" alt="Italiano" width="28" height="19"></a><a href="../../en/musica/" hreflang="en" lang="en" title="English"><img src="../../flags/gb.svg" alt="English" width="28" height="19"></a><a href="../../fr/musica/" hreflang="fr" lang="fr" title="Français"><img src="../../flags/fr.svg" alt="Français" width="28" height="19"></a><a href="../../es/musica/" hreflang="es" lang="es" title="Español" aria-current="true"><img src="../../flags/es.svg" alt="Español" width="28" height="19"></a><a href="../../pt/musica/" hreflang="pt-BR" lang="pt-BR" title="Português"><img src="../../flags/br.svg" alt="Português" width="28" height="19"></a></div><!--/bandiere-->
+</div></header>
+
+<section class="band hero">
+  <div class="in">
+    <div>
+      <p class="kicker">Música · acústica y diseño de instrumentos</p>
+      <h1>Una sala de ensayo que suena como debe</h1>
+      <p class="lead">Mediciones, cálculo y proyecto del acondicionamiento acústico, banda por banda.</p>
+      <p>Perfeccionamiento en Ingeniería aplicada a los instrumentos musicales en la Università Politecnica delle Marche.</p>
+      <div class="cta">
+        <a class="btn" href="#acustica">Acondicionamiento acústico</a>
+        <a class="btn line" href="#design">Diseño de instrumentos</a>
+      </div>
+      <nav class="idx" aria-label="En esta página">
+        <a href="#acustica">Acústica</a><a href="#caso">Un caso</a><a href="#come">Cómo trabajo</a><a href="#design">Diseño</a>
+      </nav>
+    </div>
+    <svg class="pic" viewBox="0 0 440 340" role="img" aria-label="Sección de una habitación: un rayo sonoro sale de un altavoz y rebota entre las paredes, trampas de graves en las esquinas e islas en el techo">
+      <rect x="20" y="30" width="400" height="280" rx="6" fill="none" stroke="#5b6068" stroke-width="3"/>
+      <g fill="#3a3f46"><path d="M23 33h56L23 89z"/><path d="M417 33h-56l56 56z"/><path d="M23 307h56L23 251z"/><path d="M417 307h-56l56-56z"/></g>
+      <g fill="#c2bdb4"><rect x="120" y="60" width="80" height="10" rx="3"/><rect x="240" y="60" width="80" height="10" rx="3"/></g>
+      <g stroke="#7d828a" stroke-width="2"><line x1="160" y1="33" x2="160" y2="60"/><line x1="280" y1="33" x2="280" y2="60"/></g>
+      <g fill="#c2bdb4"><rect x="23" y="140" width="10" height="70" rx="3"/><rect x="407" y="140" width="10" height="70" rx="3"/></g>
+      <rect x="60" y="240" width="34" height="56" rx="4" fill="#4a4f57"/><circle cx="77" cy="258" r="8" fill="#1d2126"/><circle cx="77" cy="281" r="11" fill="#1d2126"/>
+      <path id="ray" class="ray" d="M95 262 L240 70 L407 175 L250 307 L33 175 L160 70"/>
+      <g fill="none" stroke="#ff8a3d" stroke-width="1.6" opacity=".55"><path d="M104 256a12 12 0 0 0 0-14"/><path d="M110 262a20 20 0 0 0 0-26"/></g>
+      <circle cx="330" cy="255" r="16" fill="#f4f1ec"/><path d="M322 285c0-14 16-14 16 0z" fill="#f4f1ec"/>
+      <text x="220" y="330" text-anchor="middle" font-family="Hanken Grotesk, sans-serif" font-size="12.5" fill="#c2bdb4">trampas en esquinas · islas en el techo · paneles en pared</text>
+    </svg>
+  </div>
+</section>
+
+<section class="band" id="acustica">
+  <div class="in head" style="margin-bottom:0">
+    <h2>Acondicionamiento acústico</h2>
+    <div>
+      <p>Diseño el acondicionamiento acústico interior de salas de ensayo, estudios de grabación, home studios y locales: mediciones de la sala, cálculo del tiempo de reverberación banda por banda, elección y colocación de trampas de graves, paneles e islas en el techo.</p>
+      <p class="for">Para: músicos, escuelas de música, estudios, locales con música en directo.</p>
+      <span class="tag">Salas de ensayo</span><span class="tag">Estudios de grabación</span><span class="tag">Home studios</span><span class="tag">Locales</span><span class="tag">Escuelas de música</span>
+    </div>
+  </div>
+</section>
+
+<section class="band alt" id="caso">
+  <div class="in two">
+    <div>
+      <h2>Un caso: sala de 84 m³</h2>
+      <p style="margin-top:14px">Tiempo de reverberación (T60, fórmula de Sabine): cuánto dura el sonido en la sala después de que el instrumento ha dejado de sonar. La línea discontinua es el objetivo para una sala de ensayo, 0,5 segundos.</p>
+      <p class="for">Proyecto: 8 trampas de graves en las esquinas, 11 m² de islas en el techo, 6 m² de paneles en las paredes.</p>
+    </div>
+    <div class="card">
+      <div class="bars" id="bars"></div>
+      <p class="note">Valores calculados a partir de las mediciones de la sala.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="come">
+  <div class="in">
+    <div class="head">
+      <h2>Cómo trabajo</h2>
+      <p>Primero los números, luego los materiales: cada panel tiene un motivo y un lugar.</p>
+    </div>
+    <ol class="steps">
+      <li><b>Visita técnica</b><span>Mediciones de la sala, materiales, uso del espacio.</span></li>
+      <li><b>Cálculo</b><span>Tiempo de reverberación banda por banda, cómo es y cómo debe ser.</span></li>
+      <li><b>Proyecto</b><span>Trampas, paneles e islas: cuántos, cuáles, dónde.</span></li>
+      <li><b>Verificación</b><span>El resultado esperado, comparado con el objetivo.</span></li>
+    </ol>
+    <p style="margin-top:22px"><a class="btn" href="mailto:lfrmrc@proton.me?subject=%5BAcustica%5D%20Trattamento%20di%20una%20sala">Solicita una visita técnica</a></p>
+  </div>
+</section>
+
+<section class="band dark" id="design">
+  <div class="in head" style="margin-bottom:0">
+    <div>
+      <p class="kicker" style="color:var(--acc)">Diseño de instrumentos</p>
+      <h2>Una guitarra eléctrica nacida de una forma natural</h2>
+    </div>
+    <div>
+      <p>Un proyecto de diseño para una guitarra solid-body, desarrollado en la Università Politecnica delle Marche y revisado en 2026: contorno del cuerpo generado por una regla matemática, masa y centro de gravedad calculados, equilibrio en bandolera verificado con el cálculo.</p>
+      <p class="for">Busco un constructor o un taller de luthería para realizar juntos el primer prototipo. La presentación completa es confidencial y se comparte a petición.</p>
+      <a class="btn" href="mailto:lfrmrc@proton.me?subject=%5BDesign%5D%20Progetto%20chitarra">Solicita la presentación</a>
+    </div>
+  </div>
+</section>
+
+<footer class="band foot" id="contatti"><div class="in">
+  <div>
+    <p>Cuéntame cómo es tu sala o tu proyecto: te respondo con plazos y costes.</p>
+    <a class="mail" href="mailto:lfrmrc@proton.me?subject=%5BMusica%5D%20Richiesta">lfrmrc@proton.me</a>
+  </div>
+  <div>
+    <small>Luis Fernando Marcelino · Marcas, Italia</small>
+  </div>
+  <div class="social" aria-label="Sígueme"><span>Sígueme</span><a href="https://whatsapp.com/channel/0029Vb9EhzC5kg70q8At2Z08" rel="me noopener" target="_blank">Canal de WhatsApp</a><a href="https://www.facebook.com/profile.php?id=61596018432022" rel="me noopener" target="_blank">Facebook</a><a href="https://www.instagram.com/ferdi_marcelino/" rel="me noopener" target="_blank">Instagram</a><a href="https://www.linkedin.com/in/fernandomarcelino/" rel="me noopener" target="_blank">LinkedIn</a><a href="https://www.youtube.com/@fernandomarcelino147" rel="me noopener" target="_blank">YouTube</a><a href="https://fernando-marcelino.itch.io/" rel="me noopener" target="_blank">Juegos en itch.io</a></div>
+</div></footer>
+
+<script>
+{
+  const bars = [['Sala tal como estaba (estimación por cálculo)',3.0,'unos 3 s',''],['Con el acondicionamiento previsto en 2020, en graves',0.83,'0,83 s',''],['Con el nuevo proyecto',0.56,'0,46–0,56 s','good']], max = 3.2;
+  document.getElementById('bars').innerHTML = bars.map(b => `<div class="bar"><div class="lab"><span>${b[0]}</span><b>${b[2]}</b></div><div class="track"><div class="fill ${b[3]}" style="width:${b[1]/max*100}%"></div><div class="goal" style="left:${0.5/max*100}%"></div></div></div>`).join('');
+  const r = document.getElementById('ray'), L = r.getTotalLength();
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    r.style.strokeDasharray = L; r.style.strokeDashoffset = L;
+    r.animate([{ strokeDashoffset: L, opacity: 1 }, { strokeDashoffset: 0, opacity: 1 }, { strokeDashoffset: 0, opacity: .15 }], { duration: 4200, iterations: Infinity, easing: 'ease-in-out' });
+  }
+}
+</script>
+</body>
+</html>
