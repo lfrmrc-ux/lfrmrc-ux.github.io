@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Traducciones juradas</title>
+<meta name="claude:search" content="Página de un traductor jurado (italiano, portugués, inglés, español, francés): traducciones juradas y apostillas para empresas que exportan a Brasil y para particulares (ciudadanía, matrimonio, títulos académicos), con los pasos del servicio y una calculadora de presupuesto según el número de documentos. Al principio, dos hojas traducidas con un sello sobre fondo verde profundo.">
+<meta name="description" content="Traducciones juradas entre el italiano y el portugués, inglés, español y francés, con jura ante el tribunal y apostilla: para las empresas que exportan a Brasil y para los trámites de particulares. Presupuesto inmediato.">
+<meta property="og:title" content="Traducciones juradas: portugués, inglés, español, francés · MicroBios Co.">
+<meta property="og:description" content="Jura ante el tribunal y apostilla, en 10–15 días. Para empresas y exportación a Brasil, ciudadanía, matrimonio, títulos académicos.">
+<meta property="og:url" content="https://lfrmrc-ux.github.io/es/traduzioni/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://lfrmrc-ux.github.io/og.png">
+<meta property="og:locale" content="es_ES">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;700;800&display=swap">
+<link rel="stylesheet" href="../../comune.css">
+<style>
+:root{--c:#0f4a3a;--on:#f2faf6;--soft:#c3ddd1;--acc:#d2452f;--accon:#fff;--tint:light-dark(#e8f2ed,#15241e)}
+h1,h2{font-weight:800;letter-spacing:-.02em}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:14px;counter-reset:s;margin:0;padding:0;list-style:none}
+.steps li{counter-increment:s;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--c);color:var(--on);font-weight:800;margin-bottom:10px}
+.steps b{display:block;margin-bottom:4px}
+.steps span{color:var(--muted);font-size:15px}
+.calc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:center}
+.calc label{display:block;font-weight:700;margin-bottom:6px}
+input[type=range]{width:100%;accent-color:var(--acc);height:44px}
+.chk{display:flex;align-items:center;gap:10px;min-height:44px}
+.chk input{width:22px;height:22px;accent-color:var(--acc)}
+.total{font-size:clamp(46px,6vw,66px);font-weight:800;letter-spacing:-.03em;line-height:1;white-space:nowrap}
+.rows{margin:12px 0 0;padding:0;list-style:none;font-size:15px}
+.rows li{display:flex;justify-content:space-between;gap:12px;border-top:1px solid var(--line);padding:7px 0}
+.rows b{white-space:nowrap;font-variant-numeric:tabular-nums}
+.note{font-size:14px;color:var(--muted);margin-top:10px}
+.creds{list-style:none;margin:0;padding:0}
+.creds li{padding:12px 0;border-top:1px solid var(--line)}
+@media(max-width:760px){.calc{grid-template-columns:minmax(0,1fr)}}
+</style>
+<!--lingue-->
+<link rel="alternate" hreflang="it" href="https://lfrmrc-ux.github.io/traduzioni/">
+<link rel="alternate" hreflang="en" href="https://lfrmrc-ux.github.io/en/traduzioni/">
+<link rel="alternate" hreflang="fr" href="https://lfrmrc-ux.github.io/fr/traduzioni/">
+<link rel="alternate" hreflang="es" href="https://lfrmrc-ux.github.io/es/traduzioni/">
+<link rel="alternate" hreflang="pt-BR" href="https://lfrmrc-ux.github.io/pt/traduzioni/">
+<link rel="alternate" hreflang="x-default" href="https://lfrmrc-ux.github.io/traduzioni/">
+<style>
+.langs{display:flex;gap:6px;align-items:center;margin-left:auto}
+.langs a{display:block;line-height:0;padding:3px;border-radius:6px;opacity:.7;transition:opacity .2s,transform .2s}
+.langs a:hover,.langs a:focus-visible{opacity:1;transform:translateY(-1px)}
+.langs a[aria-current]{opacity:1;box-shadow:0 0 0 2px currentColor}
+.langs img{width:28px;height:19px;object-fit:cover;border-radius:3px;box-shadow:0 0 0 1px #00000040}
+.mast .in{position:relative}
+.mast .langs{position:absolute;top:0;right:0}
+@media(max-width:700px){.mast .langs{position:static;justify-content:flex-end;margin:0 0 14px}}
+</style>
+<!--/lingue-->
+</head>
+<body>
+<header class="top"><div class="in">
+  <a class="brand" href="../">MicroBios Co.</a>
+  <nav class="themes" aria-label="Temas">
+    <a href="../formazione/">Formación</a><a href="../traduzioni/" aria-current="page">Traducciones</a><a href="../giochi/">Juegos</a><a href="../libri/">Libros</a><a href="../musica/">Música</a>
+  </nav>
+<!--bandiere--><div class="langs" role="navigation" aria-label="Idioma"><a href="../../traduzioni/" hreflang="it" lang="it" title="Italiano"><img src="../../flags/it.svg" alt="Italiano" width="28" height="19"></a><a href="../../en/traduzioni/" hreflang="en" lang="en" title="English"><img src="../../flags/gb.svg" alt="English" width="28" height="19"></a><a href="../../fr/traduzioni/" hreflang="fr" lang="fr" title="Français"><img src="../../flags/fr.svg" alt="Français" width="28" height="19"></a><a href="../../es/traduzioni/" hreflang="es" lang="es" title="Español" aria-current="true"><img src="../../flags/es.svg" alt="Español" width="28" height="19"></a><a href="../../pt/traduzioni/" hreflang="pt-BR" lang="pt-BR" title="Português"><img src="../../flags/br.svg" alt="Português" width="28" height="19"></a></div><!--/bandiere-->
+</div></header>
+
+<section class="band hero">
+  <div class="in">
+    <div>
+      <p class="kicker">Traducciones juradas · portugués, inglés, español, francés</p>
+      <h1>Documentos traducidos, jurados y apostillados, listos para entregar</h1>
+      <p class="lead">Jura ante el tribunal y apostilla, en 10–15 días.</p>
+      <p>Del italiano al portugués de Brasil, al inglés, al español y al francés, y viceversa. Me encargo de todo en Italia, desde la jura hasta la apostilla.</p>
+      <div class="cta">
+        <a class="btn" href="#preventivo">Calcula el presupuesto</a>
+        <a class="btn line" href="mailto:lfrmrc@proton.me?subject=%5BTraduzioni%5D%20Richiesta%20di%20preventivo">Escríbeme</a>
+      </div>
+      <nav class="idx" aria-label="En esta página">
+        <a href="#aziende">Empresas y exportación</a><a href="#privati">Particulares</a><a href="#come">Cómo funciona</a><a href="#preventivo">Presupuesto</a>
+      </nav>
+    </div>
+    <svg class="pic" viewBox="0 0 440 400" role="img" aria-label="Un documento en italiano y su traducción al portugués, con un sello y una cinta">
+      <g transform="rotate(-7 150 210)">
+        <rect x="40" y="50" width="200" height="270" rx="8" fill="#0a3529"/>
+        <rect x="34" y="42" width="200" height="270" rx="8" fill="#f7f4ec"/>
+        <text x="56" y="80" font-family="Hanken Grotesk, sans-serif" font-weight="800" font-size="15" fill="#0f4a3a">Certificato</text>
+        <g fill="#c9c3b3"><rect x="56" y="96" width="150" height="7" rx="3"/><rect x="56" y="112" width="132" height="7" rx="3"/><rect x="56" y="128" width="156" height="7" rx="3"/><rect x="56" y="144" width="110" height="7" rx="3"/><rect x="56" y="172" width="150" height="7" rx="3"/><rect x="56" y="188" width="140" height="7" rx="3"/><rect x="56" y="204" width="96" height="7" rx="3"/></g>
+        <text x="56" y="290" font-family="Hanken Grotesk, sans-serif" font-weight="700" font-size="13" fill="#8a8473">IT</text>
+      </g>
+      <g transform="rotate(5 300 220)">
+        <rect x="196" y="70" width="210" height="280" rx="8" fill="#0a3529"/>
+        <rect x="188" y="62" width="210" height="280" rx="8" fill="#ffffff"/>
+        <text x="210" y="100" font-family="Hanken Grotesk, sans-serif" font-weight="800" font-size="15" fill="#0f4a3a">Certidão</text>
+        <g fill="#d6d9d4"><rect x="210" y="116" width="160" height="7" rx="3"/><rect x="210" y="132" width="140" height="7" rx="3"/><rect x="210" y="148" width="166" height="7" rx="3"/><rect x="210" y="164" width="118" height="7" rx="3"/><rect x="210" y="192" width="156" height="7" rx="3"/><rect x="210" y="208" width="130" height="7" rx="3"/></g>
+        <text x="210" y="320" font-family="Hanken Grotesk, sans-serif" font-weight="700" font-size="13" fill="#8a8473">PT</text>
+        <path d="M330 250l-12 78 22-14 18 20 6-80z" fill="#a8321f"/>
+        <circle cx="335" cy="262" r="44" fill="#d2452f"/>
+        <circle cx="335" cy="262" r="36" fill="none" stroke="#fde7e1" stroke-width="2" stroke-dasharray="3 4"/>
+        <text x="335" y="258" text-anchor="middle" font-family="Hanken Grotesk, sans-serif" font-weight="800" font-size="11.5" fill="#fff">TRADUCCIÓN</text>
+        <text x="335" y="273" text-anchor="middle" font-family="Hanken Grotesk, sans-serif" font-weight="800" font-size="11.5" fill="#fff">JURADA</text>
+      </g>
+      <path d="M214 196c20-14 40-14 60 0" fill="none" stroke="#c3ddd1" stroke-width="3" stroke-linecap="round" stroke-dasharray="2 7"/>
+      <path d="M268 188l8 8-11 3z" fill="#c3ddd1"/>
+    </svg>
+  </div>
+</section>
+
+<section class="band" id="aziende">
+  <div class="in">
+    <div class="head">
+      <h2>Para las empresas que exportan a Brasil</h2>
+      <div>
+        <p>Bodegas, cervecerías y empresas de alimentación que venden en Brasil, e importadores brasileños que compran en Italia: los documentos del envío y de la empresa llegan traducidos, jurados y, cuando hace falta, apostillados.</p>
+        <span class="tag">Fichas técnicas y etiquetas</span><span class="tag">Certificados de análisis y de origen</span><span class="tag">Contratos</span><span class="tag">Certificados registrales y estatutos</span><span class="tag">Poderes</span>
+      </div>
+    </div>
+    <div class="grid">
+      <div class="card"><h3>Vino y cerveza</h3><p>Fichas técnicas, etiquetas y certificados que acompañan la mercancía, con la terminología del sector en los dos idiomas.</p></div>
+      <div class="card"><h3>Alimentación</h3><p>Certificados, declaraciones y documentos que piden los importadores, traducidos con cuidado y entregados en un único trámite.</p></div>
+      <div class="card"><h3>Documentos societarios</h3><p>Contratos, poderes, certificados registrales y estatutos para abrir relaciones comerciales o una sede, en el idioma que haga falta.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band alt" id="privati">
+  <div class="in">
+    <div class="head">
+      <h2>Para particulares</h2>
+      <div>
+        <p>Actas y certificados para trámites en Italia y en Brasil: se parte del documento original y se entrega la traducción jurada, lista para la oficina que la pide.</p>
+      </div>
+    </div>
+    <div class="grid">
+      <div class="card"><h3>Ciudadanía</h3><p>Certidões (actas) de nacimiento, matrimonio y defunción y las demás actas del registro civil que piden los trámites de ciudadanía.</p></div>
+      <div class="card"><h3>Matrimonio y residencia</h3><p>Certificados, nulla osta (certificados de capacidad) y declaraciones para casarse, mudarse o reunirse con la familia.</p></div>
+      <div class="card"><h3>Estudios y trabajo</h3><p>Diplomas, títulos universitarios, planes de estudio, permisos de conducir y documentos para el trabajo y la seguridad social.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="come">
+  <div class="in">
+    <div class="head">
+      <h2>Cómo funciona</h2>
+      <p>Un único interlocutor de principio a fin, con plazos y costes claros antes de empezar.</p>
+    </div>
+    <ol class="steps">
+      <li><b>Me envías los documentos</b><span>Basta un escaneo o una foto legible, para el presupuesto.</span></li>
+      <li><b>Presupuesto y plazos</b><span>Precio final y fecha de entrega, antes de empezar.</span></li>
+      <li><b>Traducción y jura</b><span>Jura ante el tribunal, timbres fiscales incluidos.</span></li>
+      <li><b>Apostilla, si hace falta</b><span>Para los documentos que se usarán en el extranjero.</span></li>
+      <li><b>Entrega</b><span>En mano o por correo, en 10–15 días.</span></li>
+    </ol>
+  </div>
+</section>
+
+<section class="band alt" id="preventivo">
+  <div class="in">
+    <div class="head">
+      <h2>Presupuesto inmediato</h2>
+      <p>Para documentos de hasta 3 páginas cada uno. Para documentos más largos preparo un presupuesto a medida.</p>
+    </div>
+    <div class="card calc">
+      <div>
+        <label for="pg">¿Cuántos documentos? <span id="pgv">2</span></label>
+        <input id="pg" type="range" min="1" max="20" value="2">
+        <label class="chk" for="apo"><input id="apo" type="checkbox"> Apostilla</label>
+        <label class="chk" for="ap"><input id="ap" type="checkbox"> Envío por correo</label>
+        <p class="note">45 € por documento de hasta 3 páginas, más 50 € de gastos de gestión por cada trámite; apostilla 50 €, envío 15 €. Precios finales, timbres fiscales incluidos.</p>
+      </div>
+      <div>
+        <div class="for">Presupuesto orientativo</div>
+        <div class="total" id="tot">—</div>
+        <ul class="rows" id="det"></ul>
+        <p style="margin-top:18px"><a class="btn" href="mailto:lfrmrc@proton.me?subject=%5BTraduzioni%5D%20Richiesta%20di%20preventivo">Pide el presupuesto definitivo</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="chi">
+  <div class="in head" style="margin-bottom:0">
+    <h2>Quién traduce</h2>
+    <ul class="creds">
+      <li>Traductor e intérprete jurado ante el Tribunal de Ancona</li>
+      <li>En la lista de traductores del Consulado de Brasil en Roma</li>
+      <li>Perito y consultor técnico judicial (CTU) para el portugués ante el Tribunal de Ancona, desde 2014</li>
+      <li>Profesor universitario de lengua portuguesa en la SSML (Escuela Superior de Mediadores Lingüísticos) de Ancona, 2013–2016</li>
+    </ul>
+  </div>
+</section>
+
+<footer class="band foot" id="contatti"><div class="in">
+  <div>
+    <p>Envíame los documentos o escribe lo que necesitas: te respondo con plazos y costes.</p>
+    <a class="mail" href="mailto:lfrmrc@proton.me?subject=%5BTraduzioni%5D%20Richiesta%20di%20preventivo">lfrmrc@proton.me</a>
+  </div>
+  <div>
+    <small>Luis Fernando Marcelino · Marcas, Italia</small>
+  </div>
+  <div class="social" aria-label="Sígueme"><span>Sígueme</span><a href="https://whatsapp.com/channel/0029Vb9EhzC5kg70q8At2Z08" rel="me noopener" target="_blank">Canal de WhatsApp</a><a href="https://www.facebook.com/profile.php?id=100076035791626" rel="me noopener" target="_blank">Facebook</a><a href="https://www.instagram.com/ferdi_marcelino/" rel="me noopener" target="_blank">Instagram</a><a href="https://www.linkedin.com/in/fernandomarcelino/" rel="me noopener" target="_blank">LinkedIn</a><a href="https://www.youtube.com/@fernandomarcelino147" rel="me noopener" target="_blank">YouTube</a><a href="https://fernando-marcelino.itch.io/" rel="me noopener" target="_blank">Juegos en itch.io</a></div>
+</div></footer>
+
+<script>
+{
+  const eur = n => n.toLocaleString('it-IT', { style: 'currency', currency: 'EUR', maximumFractionDigits: 0 });
+  const pg = document.getElementById('pg'), ap = document.getElementById('ap'), apo = document.getElementById('apo');
+  const calc = () => {
+    const p = +pg.value, t = p * 45, mb = 50, a = ap.checked ? 15 : 0, o = apo.checked ? 50 : 0;
+    document.getElementById('pgv').textContent = p;
+    document.getElementById('tot').textContent = eur(t + mb + o + a);
+    document.getElementById('det').innerHTML = [[`Traducción jurada, ${p} ${p === 1 ? 'documento' : 'documentos'} × 45 €`, t], ["Gastos de gestión", mb]]
+      .concat(o ? [['Apostilla', o]] : []).concat(a ? [['Envío por correo', a]] : [])
+      .map(r => `<li><span>${r[0]}</span><b>${eur(r[1])}</b></li>`).join('');
+  };
+  pg.addEventListener('input', calc); ap.addEventListener('change', calc); apo.addEventListener('change', calc); calc();
+}
+</script>
+</body>
+</html>
