@@ -3,11 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Proposte di Luis Fernando Marcelino</title>
-<meta name="claude:search" content="Pagina di presentazione dei servizi di un traduttore giurato, formatore e divulgatore scientifico: traduzioni asseverate con calcolo del preventivo per documento, laboratori di matematica per le scuole, cicli di conferenze sui grandi scienziati, progettazione di corsi per la formazione aziendale, trattamento acustico di sale, un progetto di design di chitarra, libri e giochi. In alto una felce frattale verde che cresce punto per punto; sotto, le sezioni con strumenti, referenze e contatti. Simile a un portfolio o a una brochure di servizi professionali.">
-<meta name="description" content="Traduzioni giurate italiano-portoghese con apostille, laboratori di matematica per le scuole, conferenze di divulgazione scientifica, corsi su misura, trattamento acustico. Luis Fernando Marcelino, Marche.">
-<meta property="og:title" content="Luis Fernando Marcelino · Proposte">
-<meta property="og:description" content="Traduzioni giurate e apostille, matematica per le scuole, Scienza da Salotto, formazione aziendale, acustica e design.">
+<title>MicroBios Co.</title>
+<script>
+// vecchi indirizzi della pagina unica (#traduzioni, #scuole…) → nuove pagine
+{
+  const go = {traduzioni:'traduzioni/',scuole:'giochi/#scuole',conferenze:'formazione/#conferenze',formazione:'formazione/#aziende',acustica:'musica/#acustica',design:'musica/#design',libri:'libri/'}[location.hash.slice(1)];
+  if (go) location.replace(go);
+}
+</script>
+<meta name="claude:search" content="Pagina d'ingresso di MicroBios Co., le attività di Luis Fernando Marcelino: cinque porte colorate verso formazione, traduzioni giurate, giochi, libri e musica, poi la presentazione personale con l'elenco dei titoli e il contatto. In apertura una felce frattale che cresce punto per punto su fondo verde profondo.">
+<meta name="description" content="MicroBios Co.: formazione e conferenze, traduzioni giurate italiano-portoghese, giochi di logica, libri per bambini e saggi, acustica e design di strumenti. Luis Fernando Marcelino, Marche.">
+<meta property="og:title" content="MicroBios Co. · Luis Fernando Marcelino">
+<meta property="og:description" content="Formazione, traduzioni giurate, giochi, libri, musica: cinque strade, un solo modo di lavorare.">
 <meta property="og:url" content="https://lfrmrc-ux.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://lfrmrc-ux.github.io/og.png">
@@ -17,262 +24,84 @@
 <meta property="og:locale" content="it_IT">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;700;800&display=swap">
+<link rel="stylesheet" href="comune.css">
 <style>
-/* VOICE occasione professionale: un catalogo di servizi, caldo ma serio
-   IDEA il taccuino di un naturalista-matematico: una felce che si genera da quattro regole, e da lì sei strade
-   PICTURE la felce di Barnsley disegnata dal gioco del caos, a tutta banda, che cresce all'apertura
-   COLOUR bianco, verde felce profondo come campo dominante, verde chiaro di supporto, corallo per le azioni
-   TYPE Hanken Grotesk 800 per i titoli, 400/500 per il testo
-   LAYOUT laptop: banda verde con titolo in alto a sinistra e felce che la attraversa; sotto, una banda per proposta con forma propria. telefono: titolo, felce, indice */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1511);--ink:light-dark(#102019,#e6efe9);--mute:light-dark(#4b5d54,#9fb3a8);--deep:light-dark(#0f3d2e,#0f3326);--leaf:light-dark(#e3efe6,#14261e);--line:light-dark(#cfdcd3,#24392f);--acc:light-dark(#e8492b,#ff7a5c);--on:#f3faf5;--panel:light-dark(#f4f8f5,#101d17)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:72px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-weight:800;letter-spacing:-.02em;line-height:1.05;text-wrap:balance;margin:0}
-h1{font-size:clamp(36px,5.4vw,60px)}
-h2{font-size:clamp(30px,3.6vw,44px)}
-h3{font-size:20px;line-height:1.2}
-p{margin:0 0 .8em;max-width:68ch}
-a{color:inherit}
-.band{padding-block:clamp(32px,5vw,72px);padding-inline:max(5vw,16px)}
-.wrap{max-width:1240px;margin-inline:auto}
-.hero{background:var(--deep);color:var(--on);position:relative;overflow:hidden;padding:0}
-.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);min-height:min(88svh,760px)}
-.intro{padding:clamp(36px,6vw,88px) max(5vw,16px) 40px;align-self:start;position:relative;z-index:1}
-.intro p{color:#cfe3d7;font-size:18px}
-.lead{font-size:20px!important;color:#fff!important;margin-top:18px}
-.roles{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 26px;padding:0;list-style:none}
-.roles li{border:1px solid #3f7a62;border-radius:999px;padding:6px 14px;font-size:14.5px;color:#e6f3eb}
-.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:10px;background:var(--acc);color:#fff;text-decoration:none;font-weight:700;border:0;cursor:pointer;font:700 16px "Hanken Grotesk",sans-serif}
-.btn:hover{filter:brightness(1.08)}.btn:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #ffd2c6;outline-offset:2px}
-.ghost{background:transparent;border:1px solid currentColor;color:inherit}
-.fern{position:relative;min-height:420px}
+:root{--c:#0f3d2e;--on:#f3faf5;--soft:#cfe3d7;--acc:#e8492b;--accon:#fff;--tint:light-dark(#e3efe6,#14261e)}
+h1,h2{font-weight:800;letter-spacing:-.02em}
+.hero{padding-bottom:0}
+.hero .in{align-items:stretch}
+.fern{position:relative;min-height:440px}
 .fern canvas{position:absolute;inset:0;width:100%;height:100%}
-.fern small{position:absolute;right:16px;bottom:14px;color:#9cc7b0;font-size:13px}
-nav.idx{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
-nav.idx .wrap{display:flex;gap:4px;overflow-x:auto;padding:8px max(5vw,16px)}
-nav.idx a{flex:none;text-decoration:none;padding:10px 12px;border-radius:8px;font-weight:500;font-size:15px;color:var(--mute)}
-nav.idx a:hover{background:var(--leaf);color:var(--ink)}
-.sec{border-bottom:1px solid var(--line)}
-.head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(20px,4vw,56px);align-items:start}
-.num{font-weight:800;color:var(--acc);font-size:15px;margin-bottom:10px}
-.for{color:var(--mute);font-size:15px}
-.tag{display:inline-block;background:var(--leaf);border-radius:6px;padding:2px 8px;font-size:14px;margin:0 6px 6px 0}
-.panel{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:clamp(18px,2.4vw,28px)}
-.calc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:center}
-.calc label{display:block;font-weight:700;margin-bottom:6px}
-input[type=range]{width:100%;accent-color:var(--acc);height:44px}
-.chk{display:flex;align-items:center;gap:10px;margin-top:8px;min-height:44px}
-.chk input{width:22px;height:22px;accent-color:var(--acc)}
-.total{font-size:clamp(44px,6vw,64px);font-weight:800;letter-spacing:-.03em;line-height:1;white-space:nowrap}
-.rows{margin:12px 0 0;padding:0;list-style:none;font-size:15px}
-.rows li{display:flex;justify-content:space-between;gap:12px;border-top:1px solid var(--line);padding:7px 0}
-.rows b{white-space:nowrap;font-variant-numeric:tabular-nums}
-.note{font-size:14px;color:var(--mute);margin-top:10px}
-.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
-.cols .panel h3{margin-bottom:8px}
-.cycle{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:28px}
-.cyc{border-radius:14px;overflow:hidden;border:1px solid var(--line);background:var(--panel)}
-.cyc h3{padding:14px 16px;color:#fff}
-.cyc ol{margin:0;padding:12px 16px 16px 36px}
-.cyc li{padding:3px 0}
-.cyc .open{list-style:none;margin-left:-20px;font-weight:700;color:var(--mute);font-size:14.5px}
-.plan{list-style:none;margin:0;padding:0}
-.plan li{display:grid;grid-template-columns:5.2em minmax(0,1fr);gap:14px;padding:12px 0;border-top:1px solid var(--line)}
-.plan time{font-weight:800;font-size:20px;white-space:nowrap;font-variant-numeric:tabular-nums}
-.plan span{color:var(--mute);font-size:15px;display:block}
-.bars{display:grid;gap:14px;margin-top:6px}
-.bar .lab{display:flex;justify-content:space-between;gap:12px;font-size:15px;margin-bottom:6px}
-.bar .lab b{white-space:nowrap}
-.track{height:30px;background:var(--leaf);border-radius:6px;position:relative}
-.fill{height:100%;border-radius:6px;background:var(--mute)}
-.fill.good{background:var(--deep)}
-.goal{position:absolute;top:-6px;bottom:-6px;border-left:2px dashed var(--acc)}
-.secret{background:var(--deep);color:var(--on)}
-.secret .for,.secret p{color:#cfe3d7}
-.about{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(20px,4vw,56px)}
+.doors{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+.door{display:flex;flex-direction:column;justify-content:space-between;gap:18px;min-height:300px;border-radius:18px;padding:22px 20px;color:#fff;text-decoration:none;position:relative;overflow:hidden;transition:transform .25s,box-shadow .25s}
+.door:hover,.door:focus-visible{transform:translateY(-6px);box-shadow:0 16px 30px #0003}
+.door svg{width:64px;height:64px}
+.door h2{font-size:clamp(24px,2.2vw,30px)}
+.door p{margin:8px 0 0;font-size:15px;line-height:1.45;opacity:.9}
+.door span{font-weight:800;font-size:15px}
+.about{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(20px,4vw,56px)}
 .facts{list-style:none;margin:0;padding:0}
 .facts li{padding:10px 0;border-top:1px solid var(--line)}
-footer{background:var(--deep);color:var(--on)}
-footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px;align-items:end}
-.mail{font-size:clamp(24px,3.4vw,36px);font-weight:800;overflow-wrap:anywhere}
-.cta{margin-top:18px}
-@media(max-width:900px){.cycle{grid-template-columns:repeat(2,minmax(0,1fr))}.cols{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:760px){.hero .wrap,.head,.about,.calc{grid-template-columns:minmax(0,1fr)}.fern{min-height:340px}.intro{padding-bottom:8px}}
-@media(max-width:480px){.cycle{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:1080px){.doors{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:760px){.doors{grid-template-columns:repeat(2,minmax(0,1fr))}.door{min-height:220px}.about{grid-template-columns:minmax(0,1fr)}.fern{min-height:320px}}
+@media(max-width:420px){.doors{grid-template-columns:minmax(0,1fr)}.door{min-height:0}}
 </style>
 </head>
 <body>
-<header class="band hero">
-  <div class="wrap">
-    <div class="intro">
-      <h1>Luis Fernando Marcelino</h1>
-      <p class="lead">Traduzioni giurate, matematica per le scuole, scienza raccontata in pubblico, corsi progettati su misura, acustica e design.</p>
-      <ul class="roles">
-        <li>Traduttore e interprete giurato, Tribunale di Ancona</li>
-        <li>Autore</li>
-        <li>Formatore</li>
-        <li>Perfezionamento in Ingegneria applicata agli strumenti musicali, UNIVPM</li>
-      </ul>
-      <p>Sei proposte diverse, un solo modo di lavorare: capire bene il problema, preparare con cura, consegnare qualcosa che funziona.</p>
-      <div class="cta"><a class="btn" href="#contatti">Scrivimi</a></div>
-    </div>
-    <div class="fern" aria-label="Felce di Barnsley generata da quattro trasformazioni matematiche">
-      <canvas id="fern"></canvas>
-      <small>Felce di Barnsley: quattro regole, oltre centomila punti</small>
-    </div>
-  </div>
-</header>
+<header class="top"><div class="in">
+  <a class="brand" href="./" aria-current="page">MicroBios Co.</a>
+  <nav class="themes" aria-label="Temi">
+    <a href="formazione/">Formazione</a><a href="traduzioni/">Traduzioni</a><a href="giochi/">Giochi</a><a href="libri/">Libri</a><a href="musica/">Musica</a>
+  </nav>
+</div></header>
 
-<nav class="idx" aria-label="Sezioni"><div class="wrap">
-  <a href="#traduzioni">Traduzioni</a><a href="#scuole">Scuole</a><a href="#conferenze">Conferenze</a><a href="#formazione">Formazione aziendale</a><a href="#acustica">Acustica</a><a href="#design">Design</a><a href="#libri">Libri e giochi</a><a href="#chi">Chi sono</a><a href="#contatti">Contatti</a>
-</div></nav>
+<section class="band hero">
+  <div class="in">
+    <div style="padding-bottom:clamp(28px,4vw,56px)">
+      <p class="kicker">Luis Fernando Marcelino · Marche</p>
+      <h1>MicroBios Co.</h1>
+      <p class="lead">Formazione, traduzioni giurate, giochi, libri e musica.</p>
+      <p>Cinque strade diverse, un solo modo di lavorare: capire bene il problema, preparare con cura, consegnare qualcosa che funziona.</p>
+      <div class="cta"><a class="btn" href="#strade">Scegli una strada</a><a class="btn line" href="#chi">Chi sono</a></div>
+    </div>
+    <div class="fern" aria-label="Felce di Barnsley generata da quattro trasformazioni matematiche"><canvas id="fern"></canvas></div>
+  </div>
+</section>
 
-<main>
-<section class="band sec" id="traduzioni"><div class="wrap">
-  <div class="head">
-    <div>
-      <div class="num">1 · Traduzioni giurate</div>
-      <h2>Documenti tradotti, giurati e apostillati, pronti da consegnare</h2>
-    </div>
-    <div>
-      <p>Traduzioni asseverate in tribunale tra italiano e portoghese brasiliano, e anche da e verso inglese e spagnolo. Mi occupo di tutto in Italia, dall'asseverazione all'apostille, in 10–15 giorni.</p>
-      <p>Sono iscritto all'albo del Tribunale di Ancona e nell'elenco dei traduttori del Consolato del Brasile a Roma, e ho insegnato lingua portoghese alla SSML di Ancona.</p>
-      <p class="for">Per: aziende che esportano in Brasile (vino, birra, alimentare), importatori brasiliani, privati con pratiche di matrimonio, residenza, lavoro, titoli di studio.</p>
-      <span class="tag">Contratti e certificati</span><span class="tag">Schede tecniche ed etichette</span><span class="tag">Atti di stato civile</span><span class="tag">Titoli di studio</span>
-    </div>
+<section class="band" id="strade">
+  <div class="in">
+    <nav class="doors" aria-label="Le cinque strade">
+      <a class="door" href="formazione/" style="background:#16224a">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><g stroke="#f2b632" stroke-width="2.5"><line x1="10" y1="50" x2="22" y2="28"/><line x1="22" y1="28" x2="40" y2="34"/><line x1="40" y1="34" x2="52" y2="12"/><line x1="22" y1="28" x2="30" y2="10"/></g><g fill="#fff"><circle cx="10" cy="50" r="4"/><circle cx="22" cy="28" r="4"/><circle cx="52" cy="12" r="4"/><circle cx="30" cy="10" r="4"/></g><circle cx="40" cy="34" r="6" fill="#f2b632"/></svg>
+        <div><h2>Formazione</h2><p>Scienza da Salotto, corsi su misura per aziende, laboratori per le scuole.</p></div>
+        <span>Entra →</span>
+      </a>
+      <a class="door" href="traduzioni/" style="background:#0f4a3a">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><rect x="8" y="10" width="28" height="38" rx="3" fill="#f7f4ec" transform="rotate(-6 22 29)"/><rect x="26" y="16" width="28" height="38" rx="3" fill="#fff"/><circle cx="46" cy="46" r="9" fill="#d2452f"/></svg>
+        <div><h2>Traduzioni</h2><p>Traduzioni giurate italiano-portoghese e apostille, per aziende e privati.</p></div>
+        <span>Entra →</span>
+      </a>
+      <a class="door" href="giochi/" style="background:#4a2f1c">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M30 8c-12 0-20 9-20 20 0 6 2 10 6 13v13h18v-6h6c3 0 4-2 4-5v-6l5-2-5-8c0-12-6-19-14-19z" fill="#e9c9a2"/><circle cx="26" cy="24" r="4" fill="#d64545"/><circle cx="36" cy="22" r="4" fill="#2f6fd6"/><circle cx="31" cy="32" r="4" fill="#f2c230"/><circle cx="50" cy="12" r="3" fill="#f2c230"/></svg>
+        <div><h2>Giochi</h2><p>Giochi intelligenti: d'autore e storici, da tavolo e rompicapi.</p></div>
+        <span>Entra →</span>
+      </a>
+      <a class="door" href="libri/" style="background:#5e1f2b">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M8 14c8-3 16-3 24 2v38c-8-5-16-5-24-2z" fill="#fbf3ee"/><path d="M56 14c-8-3-16-3-24 2v38c8-5 16-5 24-2z" fill="#f0a35e"/></svg>
+        <div><h2>Libri</h2><p>«Dove sta la matematica?», «Dove sta la Fisica?» e i saggi.</p></div>
+        <span>Entra →</span>
+      </a>
+      <a class="door" href="musica/" style="background:#1d2126">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><rect x="6" y="8" width="52" height="48" rx="3" fill="none" stroke="#5b6068" stroke-width="2.5"/><path d="M8 10h10L8 20z" fill="#5b6068"/><path d="M56 10H46l10 10z" fill="#5b6068"/><path d="M14 48L30 14l18 22-30 8" fill="none" stroke="#ff8a3d" stroke-width="2.5" stroke-linejoin="round"/></svg>
+        <div><h2>Musica</h2><p>Trattamento acustico di sale prove e studi, design di strumenti.</p></div>
+        <span>Entra →</span>
+      </a>
+    </nav>
   </div>
-  <div class="panel calc" style="margin-top:28px">
-    <div>
-      <label for="pg">Quanti documenti (fino a 3 pagine ciascuno)? <span id="pgv">2</span></label>
-      <input id="pg" type="range" min="1" max="20" value="2">
-      <label class="chk" for="apo"><input id="apo" type="checkbox"> Apostille</label>
-      <label class="chk" for="ap"><input id="ap" type="checkbox"> Spedizione per posta</label>
-      <p class="note">45 € a documento fino a 3 pagine, più 50 € di spese d'ufficio per ogni pratica; apostille 50 €, spedizione 15 €. Prezzi finali, marche da bollo comprese. Per documenti più lunghi preventivo su misura.</p>
-    </div>
-    <div>
-      <div class="for">Preventivo indicativo</div>
-      <div class="total" id="tot">—</div>
-      <ul class="rows" id="det"></ul>
-    </div>
-  </div>
-  <p style="margin-top:20px"><a class="btn" href="mailto:lfrmrc@proton.me?subject=%5BTraduzioni%5D%20Richiesta%20di%20preventivo">Chiedi un preventivo</a></p>
-</div></section>
+</section>
 
-<section class="band sec" id="scuole"><div class="wrap">
-  <div class="head">
-    <div>
-      <div class="num">2 · Scuole</div>
-      <h2>Viaggio logico-matematico: la matematica si impara giocando</h2>
-    </div>
-    <div>
-      <p>Laboratori con giochi logico-matematici da culture diverse, origami, sfide con i fiammiferi e matematica ricreativa. Gli alunni lavorano su problemi aperti, in piccoli gruppi, e costruiscono i concetti facendo. Un approccio laboratoriale e interculturale, nella tradizione di Emma Castelnuovo e di Pólya.</p>
-      <p class="for">Per: scuole primarie (classi quarte e quinte), medie e superiori, come esperto esterno nei progetti extracurricolari, e per biblioteche e centri estivi.</p>
-    </div>
-  </div>
-  <div class="cols">
-    <div class="panel"><h3>Primaria</h3><p>Giochi dal mondo, curiosità sui numeri, origami per scoprire simmetrie e frazioni. Si può abbinare a un incontro con l'autore di «Dove sta la matematica?», 33 storie illustrate.</p></div>
-    <div class="panel"><h3>Secondaria di primo grado</h3><p>Strategie di gioco e storia della matematica, problem solving in quattro fasi: capire, pianificare, eseguire, verificare.</p></div>
-    <div class="panel"><h3>Secondaria di secondo grado</h3><p>Matematica ricreativa e ragionamento, con problemi che hanno sfidato i grandi matematici. Collegamenti con la fisica di «Dove sta la Fisica?».</p></div>
-  </div>
-  <p class="note" style="margin-top:16px">Esperienza recente: modulo PON «Matematicando» all'IC Federico II di Jesi, matematica, economia e diritto per la scuola superiore all'associazione FCS di Jesi, Alternativa alla religione nella scuola primaria. Durata, frequenza e gruppi si concordano con gli insegnanti. Progetto completo e curriculum su richiesta.</p>
-  <p style="margin-top:20px"><a class="btn" href="mailto:lfrmrc@proton.me?subject=%5BScuole%5D%20Laboratorio%20di%20matematica">Proponi un laboratorio alla tua scuola</a></p>
-</div></section>
-
-<section class="band sec" id="conferenze"><div class="wrap">
-  <div class="head">
-    <div>
-      <div class="num">3 · Conferenze</div>
-      <h2>Scienza da Salotto: 24 serate sui grandi scienziati</h2>
-    </div>
-    <div>
-      <p>Interventi di un'ora, con immagini, per un pubblico curioso e senza prerequisiti. Ogni serata racconta una persona, il problema che aveva davanti e l'idea che ha cambiato il mondo. Quattro cicli, ognuno aperto da una serata sulla storia della sua disciplina.</p>
-      <p class="for">Per: biblioteche e comuni, università della terza età e degli adulti, associazioni culturali, festival, scuole.</p>
-    </div>
-  </div>
-  <div class="cycle" id="cyc"></div>
-  <p class="note" style="margin-top:16px">Si può prenotare una serata singola, un ciclo intero o una selezione su misura.</p>
-  <p style="margin-top:20px"><a class="btn" href="mailto:lfrmrc@proton.me?subject=%5BConferenze%5D%20Scienza%20da%20Salotto">Prenota una serata</a></p>
-</div></section>
-
-<section class="band sec" id="formazione"><div class="wrap">
-  <div class="head">
-    <div>
-      <div class="num">4 · Formazione aziendale</div>
-      <h2>Corsi progettati su misura, pronti da condurre</h2>
-      <p style="margin-top:16px">Progetto corsi completi per enti di formazione, consulenti e aziende: obiettivi, scaletta a tempi, attività, dispense, materiali per il formatore. La teoria nasce dall'esperienza, secondo il ciclo di Kolb: fare, osservare, capire, applicare.</p>
-      <p class="for">Per: enti di formazione, formatori, uffici del personale. Temi: team building, problem solving, comunicazione, autopubblicazione.</p>
-      <p class="for">Collaboro come formatore aziendale con Oltremeta, a Civitanova Marche, e ho condotto formazioni nei progetti europei Youth in Action ed Erasmus+, in Italia e all'estero.</p>
-    </div>
-    <div class="panel">
-      <h3 style="margin-bottom:6px">Esempio: Team building e problem solving «in movimento»</h3>
-      <p class="for">Una mattina per 100 dipendenti di una catena di palestre, 10 squadre miste per ruolo.</p>
-      <ol class="plan" id="plan"></ol>
-    </div>
-  </div>
-  <p style="margin-top:20px"><a class="btn" href="mailto:lfrmrc@proton.me?subject=%5BFormazione%5D%20Progettazione%20di%20un%20corso">Parliamo del tuo corso</a></p>
-</div></section>
-
-<section class="band sec" id="acustica"><div class="wrap">
-  <div class="head">
-    <div>
-      <div class="num">5 · Acustica</div>
-      <h2>Una sala prove che suona come deve</h2>
-      <p style="margin-top:16px">Progetto il trattamento acustico interno di sale prove, studi di registrazione, home studio e locali: misure della stanza, calcolo del tempo di riverberazione banda per banda, scelta e posizione di trappole per i bassi, pannelli e isole a soffitto.</p>
-      <p class="for">Per: musicisti, scuole di musica, studi, locali con musica dal vivo.</p>
-    </div>
-    <div class="panel">
-      <h3 style="margin-bottom:4px">Un caso: sala da 84 m³</h3>
-      <p class="for">Tempo di riverberazione (T60, formula di Sabine). La linea tratteggiata è l'obiettivo per una sala prove, 0,5 secondi.</p>
-      <div class="bars" id="bars"></div>
-      <p class="note">Progetto: 8 trappole per i bassi negli spigoli, 11 m² di isole a soffitto, 6 m² di pannelli a parete.</p>
-    </div>
-  </div>
-  <p style="margin-top:20px"><a class="btn" href="mailto:lfrmrc@proton.me?subject=%5BAcustica%5D%20Trattamento%20di%20una%20sala">Chiedi un sopralluogo</a></p>
-</div></section>
-
-<section class="band sec secret" id="design"><div class="wrap">
-  <div class="head">
-    <div>
-      <div class="num" style="color:#ffb3a1">6 · Design di strumenti</div>
-      <h2>Una chitarra elettrica nata da una forma naturale</h2>
-    </div>
-    <div>
-      <p>Un progetto di design per una chitarra solid-body, sviluppato all'Università Politecnica delle Marche e rivisto nel 2026: contorno del corpo generato da una regola matematica, massa e baricentro calcolati, bilanciamento in tracolla verificato con il calcolo.</p>
-      <p class="for">Cerco un costruttore o un laboratorio di liuteria per realizzare insieme il primo prototipo. La presentazione completa è riservata e si condivide su richiesta.</p>
-      <a class="btn" href="mailto:lfrmrc@proton.me?subject=%5BDesign%5D%20Progetto%20chitarra">Chiedi la presentazione</a>
-    </div>
-  </div>
-</div></section>
-
-<section class="band sec" id="libri"><div class="wrap">
-  <div class="head">
-    <div>
-      <div class="num">Libri e giochi</div>
-      <h2>Da leggere e da giocare</h2>
-    </div>
-    <div>
-      <p>I libri per ragazzi sono la base dei laboratori nelle scuole e delle presentazioni in libreria; i giochi da tavolo nascono da anni di laboratori di logica con bambini e adulti.</p>
-    </div>
-  </div>
-  <div class="cols">
-    <div class="panel"><h3>Dove sta la matematica?</h3><p>33 storie illustrate per bambini curiosi e genitori: la matematica nei girasoli, negli alveari, nella musica.</p><a class="btn ghost" href="https://www.amazon.it/dp/B0HG6DY4Z5">Su Amazon</a></div>
-    <div class="panel"><h3>Dove sta la Fisica?</h3><p>Il secondo volume della collana: la fisica nelle cose di tutti i giorni, raccontata con storie e illustrazioni.</p><a class="btn ghost" href="https://www.amazon.it/dp/B0HTF8DDQT">Su Amazon</a></div>
-    <div class="panel"><h3>Giochi Populus Ludi</h3><p>Giochi di strategia originali, «Think ahead»: da giocare sul tavolo, nel browser e sul telefono.</p><a class="btn ghost" href="https://populusludi.github.io">Il sito dei giochi</a></div>
-  </div>
-  <h3 style="margin-top:32px">I saggi</h3>
-  <div class="cols">
-    <div class="panel"><h3>La Costante Marcelino</h3><p>Ricerca sui numeri primi: la costante che dà il titolo al libro, con i calcoli e le verifiche.</p><a class="btn ghost" href="https://www.amazon.it/s?k=La+Costante+Marcelino">Su Amazon</a></div>
-    <div class="panel"><h3>La Topografia del Potere</h3><p>Saggio di geopolitica: una mappa delle strategie delle potenze, con un registro di previsioni da verificare nel tempo.</p><a class="btn ghost" href="https://www.amazon.it/s?k=La+Topografia+del+Potere+Marcelino">Su Amazon</a></div>
-    <div class="panel"><h3>Note sul Discorso Emancipatorio</h3><p>Saggio di scienze umane sul linguaggio dei movimenti di emancipazione e sul modo in cui costruiscono consenso.</p><a class="btn ghost" href="https://www.amazon.it/s?k=Note+sul+Discorso+Emancipatorio">Su Amazon</a></div>
-    <div class="panel"><h3>Geometria dell'Egemonia</h3><p>Saggio di teoria politica: come si forma e come si mantiene l'egemonia.</p><a class="btn ghost" href="https://www.amazon.it/s?k=Geometria+dell%27Egemonia+Marcelino">Su Amazon</a></div>
-    <div class="panel"><h3>Della Natura Umana</h3><p>Saggio sulla coscienza e sulla natura umana, tra fisica, biologia e filosofia della mente. Nuova edizione in arrivo.</p><a class="btn ghost" href="mailto:lfrmrc@proton.me?subject=Della%20Natura%20Umana">Avvisami quando esce</a></div>
-  </div>
-</div></section>
-
-<section class="band" id="chi"><div class="wrap about">
+<section class="band alt" id="chi"><div class="in about">
   <div>
     <h2>Chi sono</h2>
     <p style="margin-top:16px">Vivo nelle Marche e lavoro tra le lingue, la matematica e la musica: traduco e interpreto come traduttore giurato, insegno, scrivo libri di divulgazione e per bambini, invento giochi da tavolo e studio l'acustica degli strumenti.</p>
@@ -296,46 +125,46 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px;
     <li>Ideatore dei giochi Populus Ludi</li>
   </ul>
 </div></section>
-</main>
 
-<footer class="band" id="contatti"><div class="wrap">
+<footer class="band foot" id="contatti"><div class="in">
   <div>
-    <p style="color:#cfe3d7;margin-bottom:6px">Per un preventivo o una proposta</p>
+    <p>Per un preventivo o una proposta</p>
     <a class="mail" href="mailto:lfrmrc@proton.me">lfrmrc@proton.me</a>
-    <p style="color:#cfe3d7;margin-top:8px">Scrivi cosa ti serve: rispondo con tempi e costi.</p>
+    <p style="margin-top:8px">Scrivi cosa ti serve: rispondo con tempi e costi.</p>
   </div>
-  <p style="color:#9cc7b0;font-size:14px;margin:0">Luis Fernando Marcelino · Marche, Italia</p>
+  <div>
+    <small>MicroBios Co. · Luis Fernando Marcelino · Marche, Italia</small>
+  </div>
 </div></footer>
 
 <script>
 {
-const eur=n=>n.toLocaleString('it-IT',{style:'currency',currency:'EUR',maximumFractionDigits:0});
-const pg=document.getElementById('pg'),ap=document.getElementById('ap'),apo=document.getElementById('apo');
-const calc=()=>{const p=+pg.value,t=p*45,mb=50,a=ap.checked?15:0,o=apo.checked?50:0;
-document.getElementById('pgv').textContent=p;
-document.getElementById('tot').textContent=eur(t+mb+o+a);
-document.getElementById('det').innerHTML=[[`Traduzione giurata, ${p} ${p===1?'documento':'documenti'} × 45 €`,t],["Spese d'ufficio",mb]].concat(o?[['Apostille',o]]:[]).concat(a?[['Spedizione per posta',a]]:[]).map(r=>`<li><span>${r[0]}</span><b>${eur(r[1])}</b></li>`).join('');};
-pg.addEventListener('input',calc);ap.addEventListener('change',calc);apo.addEventListener('change',calc);calc();
-
-const cyc=[['Matematica','#0f3d2e','Storia della matematica',['Euclide','Archimede','al-Khwārizmī','Euler','Gauss']],['Fisica','#1f4f7a','Storia della fisica',['Galileo','Newton','Faraday','Einstein','Marie Curie']],['Biologia','#6a5a12','Storia della biologia',['Darwin','Mendel','Pasteur','Fleming','Rosalind Franklin']],['Chimica','#8a2f1c','Storia della chimica',['Lavoisier','Mendeleev','Haber','Natta','Dorothy Hodgkin']]];
-document.getElementById('cyc').innerHTML=cyc.map(c=>`<div class="cyc"><h3 style="background:${c[1]}">${c[0]}</h3><ol><li class="open">Apertura: ${c[2]}</li>${c[3].map(n=>`<li>${n}</li>`).join('')}</ol></div>`).join('');
-
-const plan=[['9:00','Apertura','Sociogramma in movimento, il patto d\'aula'],['9:30','Fiducia e comunicazione','Campo minato a coppie, istruzioni chiare'],['10:15','Coordinazione e ruoli','Bastone leggero, le fasi del gruppo'],['11:20','Problem solving a stazioni','Cinque prove a rotazione, quattro passi per risolvere'],['12:10','Sfida collettiva','Dieci squadre, un solo risultato'],['12:40','Trasferimento','Dal gioco a un problema reale del lavoro']];
-document.getElementById('plan').innerHTML=plan.map(r=>`<li><time>${r[0]}</time><div><b>${r[1]}</b><span>${r[2]}</span></div></li>`).join('');
-
-const bars=[['Stanza com\'era (stima di calcolo)',3.0,'circa 3 s',''],['Con il trattamento previsto nel 2020, ai bassi',0.83,'0,83 s',''],['Con il nuovo progetto',0.56,'0,46–0,56 s','good']],max=3.2;
-document.getElementById('bars').innerHTML=bars.map(b=>`<div class="bar"><div class="lab"><span>${b[0]}</span><b>${b[2]}</b></div><div class="track"><div class="fill ${b[3]}" style="width:${b[1]/max*100}%"></div><div class="goal" style="left:${0.5/max*100}%"></div></div></div>`).join('');
-
-const cv=document.getElementById('fern'),box=cv.parentElement,ctx=cv.getContext('2d');
-const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
-let job=0;
-const draw=()=>{const W=box.clientWidth,H=box.clientHeight,r=Math.min(devicePixelRatio||1,2);cv.width=W*r;cv.height=H*r;ctx.setTransform(r,0,0,r,0,0);ctx.clearRect(0,0,W,H);
-const s=Math.min(H/10.6,W/6.2)*1.02,ox=W*.52,oy=H-10;let x=0,y=0,n=0,id=++job;const N=W<500?60000:110000;
-const step=()=>{if(id!==job)return;const lim=still?N:Math.min(N,n+6000);for(;n<lim;n++){const p=Math.random();let nx,ny;
-if(p<.01){nx=0;ny=.16*y}else if(p<.86){nx=.85*x+.04*y;ny=-.04*x+.85*y+1.6}else if(p<.93){nx=.2*x-.26*y;ny=.23*x+.22*y+1.6}else{nx=-.15*x+.28*y;ny=.26*x+.24*y+.44}
-x=nx;y=ny;const t=y/10;ctx.fillStyle=`rgba(${Math.round(120+90*t)},${Math.round(200+40*t)},${Math.round(140+40*t)},.55)`;ctx.fillRect(ox+x*s*1.05,oy-y*s,1.1,1.1)}
-if(n<N)requestAnimationFrame(step)};step()};
-const ro=new ResizeObserver(draw);ro.observe(box);
+  const cv = document.getElementById('fern'), box = cv.parentElement, ctx = cv.getContext('2d');
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let job = 0;
+  const draw = () => {
+    const W = box.clientWidth, H = box.clientHeight, r = Math.min(devicePixelRatio || 1, 2);
+    cv.width = W * r; cv.height = H * r; ctx.setTransform(r, 0, 0, r, 0, 0); ctx.clearRect(0, 0, W, H);
+    const s = Math.min(H / 10.6, W / 6.2) * 1.02, ox = W * .52, oy = H - 4;
+    let x = 0, y = 0, n = 0; const id = ++job, N = W < 500 ? 60000 : 110000;
+    const step = () => {
+      if (id !== job) return;
+      const lim = still ? N : Math.min(N, n + 6000);
+      for (; n < lim; n++) {
+        const p = Math.random(); let nx, ny;
+        if (p < .01) { nx = 0; ny = .16 * y; }
+        else if (p < .86) { nx = .85 * x + .04 * y; ny = -.04 * x + .85 * y + 1.6; }
+        else if (p < .93) { nx = .2 * x - .26 * y; ny = .23 * x + .22 * y + 1.6; }
+        else { nx = -.15 * x + .28 * y; ny = .26 * x + .24 * y + .44; }
+        x = nx; y = ny; const t = y / 10;
+        ctx.fillStyle = `rgba(${Math.round(120 + 90 * t)},${Math.round(200 + 40 * t)},${Math.round(140 + 40 * t)},.55)`;
+        ctx.fillRect(ox + x * s * 1.05, oy - y * s, 1.1, 1.1);
+      }
+      if (n < N) requestAnimationFrame(step);
+    };
+    step();
+  };
+  new ResizeObserver(draw).observe(box);
 }
 </script>
 </body>
