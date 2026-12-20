@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jeux intelligents</title>
+<meta name="claude:search" content="Page « Jeux intelligents » qui présente les jeux de société et les casse-têtes de Populus Ludi, répartis en jeux d'auteur et jeux historiques, avec icônes, règles en bref et boutons pour jouer dans le navigateur ou télécharger l'application. En ouverture une tête de profil contenant un réseau de pions colorés, section pour les écoles avec des ateliers de mathématiques par le jeu. Catalogue de jeux, vitrine, site de services.">
+<meta name="description" content="Jeux de société et casse-têtes pour entraîner le raisonnement : six jeux d'auteur et trois jeux historiques, dans le navigateur et sur le téléphone. Ateliers de mathématiques par le jeu pour les écoles.">
+<meta property="og:title" content="Jeux intelligents · MicroBios Co.">
+<meta property="og:description" content="Jeux d'auteur et jeux historiques, de société et casse-têtes : dans le navigateur, sur le téléphone et en classe.">
+<meta property="og:url" content="https://lfrmrc-ux.github.io/fr/giochi/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://lfrmrc-ux.github.io/og.png">
+<meta property="og:locale" content="fr_FR">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@600;700&family=Hanken+Grotesk:wght@800&family=Nunito+Sans:wght@400;600;700;800&display=swap">
+<style>
+:root{color-scheme:light dark;
+  --bg:light-dark(#ffffff,#15110d);--ink:light-dark(#1d1712,#f1e9df);--muted:light-dark(#62574c,#b9ab9b);
+  --wood:#4a2f1c;--wood2:#5e3d25;--woodink:#fff7ee;--woodmuted:#e3cdb3;
+  --sea:light-dark(#1b74c9,#165a9c);--seaink:#ffffff;
+  --card:light-dark(#ffffff,#211a14);--line:light-dark(#e6ddd2,#3a2f25);
+  --red:#d33a3f;--redink:#ffffff;--gold:#e7b545}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.55 "Nunito Sans",system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:"Zilla Slab",Rockwell,Georgia,serif;line-height:1.05;margin:0}
+h1{font-size:clamp(44px,7vw,84px)}
+h2{font-size:clamp(30px,4vw,44px)}
+h3{font-size:22px}
+.band{padding-block:clamp(32px,5vw,72px);padding-inline:max(5vw,16px)}
+.in{max-width:1240px;margin-inline:auto}
+/* barre du haut */
+nav{position:sticky;top:0;z-index:5;background:var(--wood);color:var(--woodink);padding:10px max(5vw,16px);border-bottom:1px solid #00000033}
+nav .in{display:flex;align-items:center;gap:8px 20px;flex-wrap:wrap}
+nav b{font-family:"Zilla Slab",Georgia,serif;font-size:20px;margin-right:auto}
+nav b a{text-decoration:none}
+nav .links{display:flex;gap:4px;flex-wrap:wrap}
+nav .links a{text-decoration:none;font-weight:700;font-size:15px;padding:10px 12px;border-radius:8px}
+nav .links a:hover,nav .links a:focus-visible{background:#ffffff1f;outline:none}
+nav .links a{opacity:.85}nav .links a[aria-current]{opacity:1;background:#ffffff2e}nav b a{font-family:"Hanken Grotesk",system-ui,sans-serif;font-weight:800;font-size:19px}
+.idx{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}.idx a{text-decoration:none;font-weight:700;font-size:15px;padding:9px 14px;border-radius:999px;border:1px solid #ffffff55}.idx a:hover{background:#ffffff1c}
+/* ouverture */
+header{background:var(--wood);color:var(--woodink)}
+header .in{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center}
+header p{color:var(--woodmuted);font-size:18px;max-width:34em;margin:18px 0 0}
+header .lead{font:600 clamp(20px,2.4vw,26px)/1.25 "Zilla Slab",Georgia,serif;color:var(--woodink);margin-top:14px}
+header .who{font-weight:800;color:var(--gold);margin:0 0 14px;font-size:16px}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:10px 18px;border-radius:10px;font-weight:800;text-decoration:none;font-size:15.5px;border:2px solid transparent}
+.btn.red{background:var(--red);color:var(--redink)}
+.btn.line{border-color:currentColor}
+.btn:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.btn svg{width:18px;height:18px;flex:none}
+.mind{width:100%;max-width:520px;justify-self:center;overflow:visible}
+.mind .dot{transition:transform .3s}
+.facts{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:28px;padding-top:20px;border-top:1px solid #ffffff2e}
+.facts div{font-size:14.5px;color:var(--woodmuted)}
+.facts strong{display:block;font-family:"Zilla Slab",Georgia,serif;font-size:30px;color:var(--woodink);line-height:1.1}
+/* sections des jeux */
+.head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px 48px;align-items:end;margin-bottom:28px}
+.head p{margin:0;color:var(--muted);font-size:17px}
+.kind{display:flex;align-items:center;gap:14px;margin:34px 0 16px;font-family:"Zilla Slab",Georgia,serif;font-size:24px}
+.kind::after{content:"";flex:1;height:2px;background:var(--line)}
+.kind small{font:700 14px "Nunito Sans",sans-serif;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:18px}
+.game{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;display:grid;grid-template-columns:88px minmax(0,1fr);gap:4px 16px;align-content:start}
+.game img{width:88px;height:88px;border-radius:16px;grid-row:span 2}
+.game h3{align-self:end}
+.game .pl{font-size:14px;font-weight:700;color:var(--muted);align-self:start}
+.game p{grid-column:1/-1;margin:10px 0 0;font-size:15.5px}
+.game .go{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.go a{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:8px 14px;border-radius:9px;font-weight:800;font-size:14.5px;text-decoration:none;background:var(--ink);color:var(--bg)}
+.go a.alt{background:transparent;color:var(--ink);border:2px solid var(--line)}
+.go a:focus-visible{outline:3px solid var(--sea);outline-offset:2px}
+.go svg{width:16px;height:16px;flex:none}
+/* jeux historiques */
+#storici{background:var(--sea);color:var(--seaink)}
+#storici .head p,#storici .kind small{color:#e2eefb}
+#storici .kind::after{background:#ffffff40}
+#storici .game{--ink:#1d1712;--bg:#fff;--muted:#62574c;--line:#e6ddd2;color:var(--ink);background:#fff;border-color:#ffffff}
+.note{display:inline-block;margin-top:14px;padding:8px 12px;border-radius:8px;background:#ffffff26;font-weight:700;font-size:15px}
+/* écoles */
+#scuole{background:light-dark(#f4ece2,#1d1712)}
+.levels{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:18px;margin-top:28px}
+.levels div{background:var(--card);border-radius:14px;padding:20px;border:1px solid var(--line)}
+.levels h3{font-size:20px;margin-bottom:8px}
+.levels p{margin:0;font-size:15.5px}
+.steps{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 0;padding:0;list-style:none}
+.steps li{background:var(--wood);color:var(--woodink);padding:8px 14px;border-radius:999px;font-weight:700;font-size:14.5px}
+.ask{margin-top:30px;display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px}
+.ask span{color:var(--muted);font-size:15px}
+/* pied de page */
+footer{background:var(--wood);color:var(--woodmuted);font-size:15px}
+footer .in{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between;align-items:center}
+footer a{color:var(--woodink);font-weight:700}
+@media(max-width:820px){header .in,.head{grid-template-columns:minmax(0,1fr)}.mind{max-width:380px}}
+@media(max-width:520px){nav .links a{padding:8px 9px;font-size:14px}.game{grid-template-columns:72px minmax(0,1fr)}.game img{width:72px;height:72px}}
+
+/* suivez-moi */
+.social{flex-basis:100%;display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:22px}
+.social span{font-weight:800;margin-right:4px}
+.social a{text-decoration:none;font-weight:700;font-size:14.5px;padding:8px 13px;border-radius:999px;border:1px solid #ffffff55}
+.social a:hover,.social a:focus-visible{background:#ffffff22}
+</style>
+<!--lingue-->
+<link rel="alternate" hreflang="it" href="https://lfrmrc-ux.github.io/giochi/">
+<link rel="alternate" hreflang="en" href="https://lfrmrc-ux.github.io/en/giochi/">
+<link rel="alternate" hreflang="fr" href="https://lfrmrc-ux.github.io/fr/giochi/">
+<link rel="alternate" hreflang="es" href="https://lfrmrc-ux.github.io/es/giochi/">
+<link rel="alternate" hreflang="pt-BR" href="https://lfrmrc-ux.github.io/pt/giochi/">
+<link rel="alternate" hreflang="x-default" href="https://lfrmrc-ux.github.io/giochi/">
+<style>
+.langs{display:flex;gap:6px;align-items:center;margin-left:auto}
+.langs a{display:block;line-height:0;padding:3px;border-radius:6px;opacity:.7;transition:opacity .2s,transform .2s}
+.langs a:hover,.langs a:focus-visible{opacity:1;transform:translateY(-1px)}
+.langs a[aria-current]{opacity:1;box-shadow:0 0 0 2px currentColor}
+.langs img{width:28px;height:19px;object-fit:cover;border-radius:3px;box-shadow:0 0 0 1px #00000040}
+.mast .in{position:relative}
+.mast .langs{position:absolute;top:0;right:0}
+@media(max-width:700px){.mast .langs{position:static;justify-content:flex-end;margin:0 0 14px}}
+</style>
+<!--/lingue-->
+</head>
+<body>
+<nav aria-label="Thèmes">
+  <div class="in">
+    <b><a href="../">MicroBios Co.</a></b>
+    <div class="links">
+      <a href="../formazione/">Formation</a><a href="../traduzioni/">Traductions</a><a href="../giochi/" aria-current="page">Jeux</a><a href="../libri/">Livres</a><a href="../musica/">Musique</a>
+    </div><!--bandiere--><div class="langs" role="navigation" aria-label="Langue"><a href="../../giochi/" hreflang="it" lang="it" title="Italiano"><img src="../../flags/it.svg" alt="Italiano" width="28" height="19"></a><a href="../../en/giochi/" hreflang="en" lang="en" title="English"><img src="../../flags/gb.svg" alt="English" width="28" height="19"></a><a href="../../fr/giochi/" hreflang="fr" lang="fr" title="Français" aria-current="true"><img src="../../flags/fr.svg" alt="Français" width="28" height="19"></a><a href="../../es/giochi/" hreflang="es" lang="es" title="Español"><img src="../../flags/es.svg" alt="Español" width="28" height="19"></a><a href="../../pt/giochi/" hreflang="pt-BR" lang="pt-BR" title="Português"><img src="../../flags/br.svg" alt="Português" width="28" height="19"></a></div><!--/bandiere-->
+
+  </div>
+</nav>
+
+<header class="band">
+  <div class="in">
+    <div>
+      <p class="who">Populus Ludi — Think ahead</p>
+      <h1>Jeux intelligents</h1>
+      <p class="lead">Des jeux pour entraîner l'esprit</p>
+      <p>Six jeux d'auteur et trois jeux historiques, à jouer sur la table, dans le navigateur et sur le téléphone : contre l'ordinateur, à deux sur le même écran ou en solo. Les règles sont intégrées à chaque jeu, en italien, portugais, anglais et espagnol.</p>
+      <div class="cta">
+        <a class="btn red" href="https://play.google.com/store/apps/details?id=io.github.populusludi.app"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 2.8v18.4c0 .5.5.8 1 .6l15.6-8.9c.5-.3.5-1 0-1.3L5 2.2c-.5-.2-1 .1-1 .6z"/></svg>L'application sur Google Play</a>
+        <a class="btn line" href="#scuole">Ateliers pour les écoles</a>
+      </div>
+      <nav class="idx" aria-label="Sur cette page" style="position:static;background:none;border:0;padding:0"><a href="#autore">Jeux d'auteur</a><a href="#storici">Jeux historiques</a><a href="#scuole">Pour les écoles</a><a href="#contatti">Contact</a></nav>
+      <div class="facts">
+        <div><strong>9</strong>jeux</div>
+        <div><strong>4</strong>langues</div>
+        <div><strong>1–4</strong>joueurs</div>
+      </div>
+    </div>
+    <svg class="mind" viewBox="0 0 420 420" role="img" aria-label="Une tête de profil contenant un réseau de pions reliés entre eux">
+      <defs>
+        <clipPath id="skull"><path d="M150 392V326C108 306 82 258 82 202C82 118 146 56 228 56C306 56 356 114 356 186C356 206 351 222 345 234L368 276C372 284 366 290 357 290H343V316C343 330 333 338 319 338H284V392Z"/></clipPath>
+        <radialGradient id="glow" cx="58%" cy="38%" r="60%"><stop offset="0" stop-color="#f3dcb4"/><stop offset="1" stop-color="#c79a63"/></radialGradient>
+      </defs>
+      <circle cx="232" cy="196" r="176" fill="#ffffff0d"/>
+      <path d="M150 392V326C108 306 82 258 82 202C82 118 146 56 228 56C306 56 356 114 356 186C356 206 351 222 345 234L368 276C372 284 366 290 357 290H343V316C343 330 333 338 319 338H284V392Z" fill="url(#glow)"/>
+      <g clip-path="url(#skull)" id="net"></g>
+      <path d="M150 392V326C108 306 82 258 82 202C82 118 146 56 228 56C306 56 356 114 356 186C356 206 351 222 345 234L368 276C372 284 366 290 357 290H343V316C343 330 333 338 319 338H284V392Z" fill="none" stroke="#2c1a0e" stroke-width="5" stroke-linejoin="round"/>
+      <g id="thoughts"></g>
+    </svg>
+</div>
+  </div>
+</header>
+
+<section class="band" id="autore">
+  <div class="in">
+    <div class="head">
+      <h2>Jeux d'auteur</h2>
+      <p>Créés par Luis Fernando Marcelino, nés de plusieurs années d'ateliers de logique avec des enfants et des adultes.</p>
+    </div>
+    <div class="kind">Jeux de société <small>4 jeux</small></div>
+    <div class="grid" id="autore-tavolo"></div>
+    <div class="kind">Casse-têtes <small>2 jeux</small></div>
+    <div class="grid" id="autore-rompicapi"></div>
+  </div>
+</section>
+
+<section class="band" id="storici">
+  <div class="in">
+    <div class="head">
+      <div>
+        <h2>Jeux historiques</h2>
+        <span class="note">Jeux traditionnels ou d'autres auteurs, pas de Luis Fernando Marcelino</span>
+      </div>
+      <p>Des classiques du raisonnement, recréés en version numérique avec le même soin que les jeux d'auteur : ordinateur à trois niveaux, conseils et règles en quatre langues.</p>
+    </div>
+    <div class="kind">Jeux de société <small>2 jeux</small></div>
+    <div class="grid" id="storici-tavolo"></div>
+    <div class="kind">Casse-têtes <small>1 jeu</small></div>
+    <div class="grid" id="storici-rompicapi"></div>
+  </div>
+</section>
+
+<section class="band" id="scuole">
+  <div class="in">
+    <div class="head">
+      <h2>Voyage logico-mathématique : les mathématiques s'apprennent en jouant</h2>
+      <p>Des ateliers avec des jeux de différentes cultures, de l'origami, des défis avec des allumettes et des mathématiques récréatives. Les élèves travaillent en petits groupes sur des problèmes ouverts et construisent les concepts en faisant, dans la tradition d'Emma Castelnuovo et de Pólya.</p>
+    </div>
+    <div class="levels">
+      <div><h3>Primaire</h3><p>Jeux du monde, curiosités sur les nombres, origami pour découvrir les symétries et les fractions. Peut être associé à une rencontre autour du livre « Dove sta la matematica? » (Où sont les mathématiques ?).</p></div>
+      <div><h3>Collège</h3><p>Stratégies de jeu et histoire des mathématiques : on gagne en pensant quelques coups à l'avance, comme au Nim et à la Trappola.</p></div>
+      <div><h3>Lycée</h3><p>Mathématiques récréatives et raisonnement, avec des problèmes qui ont défié les grands mathématiciens et des liens avec la physique.</p></div>
+    </div>
+    <ul class="steps" aria-label="Les quatre étapes de la résolution de problèmes">
+      <li>Comprendre</li><li>Planifier</li><li>Exécuter</li><li>Vérifier</li>
+    </ul>
+    <p>Expérience récente : module PON « Matematicando » (projet scolaire financé par l'UE) à l'IC Federico II de Jesi, activité alternative à l'enseignement de la religion à l'école primaire. Durée, fréquence et groupes se définissent avec les enseignants ; projet complet et CV sur demande.</p>
+    <div class="ask">
+      <a class="btn red" href="mailto:lfrmrc@proton.me?subject=%5BScuole%5D%20Laboratorio%20di%20giochi%20e%20matematica">Proposez un atelier à votre école</a>
+      <span>ou écrivez à lfrmrc@proton.me</span>
+    </div>
+  </div>
+</section>
+
+<footer class="band" id="contatti">
+  <div class="in">
+    <div>Jeux Populus Ludi : jeux d'auteur de Luis Fernando Marcelino et jeux historiques · Écrivez à <a href="mailto:lfrmrc@proton.me?subject=%5BGiochi%5D%20Informazioni">lfrmrc@proton.me</a></div>
+    <div class="social" aria-label="Suivez-moi"><span>Suivez-moi</span><a href="https://whatsapp.com/channel/0029Vb9EhzC5kg70q8At2Z08" rel="me noopener" target="_blank">Chaîne WhatsApp</a><a href="https://www.facebook.com/profile.php?id=61596018432022" rel="me noopener" target="_blank">Facebook</a><a href="https://www.instagram.com/ferdi_marcelino/" rel="me noopener" target="_blank">Instagram</a><a href="https://www.linkedin.com/in/fernandomarcelino/" rel="me noopener" target="_blank">LinkedIn</a><a href="https://www.youtube.com/@fernandomarcelino147" rel="me noopener" target="_blank">YouTube</a><a href="https://fernando-marcelino.itch.io/" rel="me noopener" target="_blank">Jeux sur itch.io</a></div>
+</div>
+</footer>
+
+<script>
+{
+  const NS = 'http://www.w3.org/2000/svg', net = document.getElementById('net'), th = document.getElementById('thoughts');
+  const el = (t, a, p) => { const e = document.createElementNS(NS, t); for (const k in a) e.setAttribute(k, a[k]); p.appendChild(e); return e; };
+  const pts = [];
+  for (let r = 0; r < 9; r++) for (let c = 0; c < 9; c++) pts.push([70 + c * 36 + (r % 2) * 18, 70 + r * 31]);
+  const near = (a, b) => Math.hypot(a[0] - b[0], a[1] - b[1]) < 40;
+  for (let i = 0; i < pts.length; i++) for (let j = i + 1; j < pts.length; j++)
+    if (near(pts[i], pts[j])) el('line', { x1: pts[i][0], y1: pts[i][1], x2: pts[j][0], y2: pts[j][1], stroke: '#8a5a32', 'stroke-width': 2.2, 'stroke-opacity': .55 }, net);
+  const COL = { r: '#d33a3f', b: '#1b74c9', y: '#e7b545', g: '#1f9a5c', w: '#fff7ee' };
+  const lit = { 14: 'r', 22: 'b', 23: 'w', 31: 'y', 13: 'g', 32: 'r', 40: 'b', 21: 'y', 30: 'w', 41: 'g', 15: 'b', 39: 'r' };
+  pts.forEach(([x, y], i) => {
+    const k = lit[i];
+    el('circle', { cx: x, cy: y, r: k ? 9 : 4.5, fill: k ? COL[k] : '#9b6b3f', stroke: k ? '#2c1a0e' : 'none', 'stroke-width': 1.6 }, net);
+    if (k) el('circle', { cx: x - 3, cy: y - 3, r: 2.6, fill: '#ffffff', 'fill-opacity': .7 }, net);
+  });
+  [[318, 44, 9, 'y'], [346, 22, 12, 'b'], [384, 6, 16, 'r']].forEach(([x, y, r, k]) => {
+    el('circle', { cx: x, cy: y, r, fill: COL[k], stroke: '#2c1a0e', 'stroke-width': 2 }, th);
+    el('circle', { cx: x - r * .35, cy: y - r * .35, r: r * .3, fill: '#fff', 'fill-opacity': .7 }, th);
+  });
+}
+</script>
+<script>
+{
+  const PLAY = 'https://play.google.com/store/apps/details?id=io.github.populusludi.app';
+  const ITCH = 'https://fernando-marcelino.itch.io/';
+  const G = [
+    ['autore-tavolo', 'esparta', 'Esparta', '2 joueurs ou contre l’ordinateur', 'Spartiates et Hilotes : courez vers la pointe adverse ou capturez toutes ses billes.', 'esparta'],
+    ['autore-tavolo', 'metamorphose', 'Metamorphose', '2 joueurs ou contre l’ordinateur', 'Des chenilles en losange qui se retournent et changent de direction. Leur dos est secret.', ''],
+    ['autore-tavolo', 'tres', 'Delta', '3 joueurs ou contre l’ordinateur', 'Pour trois joueurs : on se déplace et on capture comme aux dames, et les pièces qui forment des triangles vont plus loin.', ''],
+    ['autore-tavolo', 'giro', 'Giro', '2 à 4 joueurs ou contre l’ordinateur', 'Des dés neutres sur une grille 6×6 : encerclez-les et retournez-les de X à O, puis à vide, puis hors jeu. Celui qui en capture le plus gagne.', ''],
+    ['autore-rompicapi', 'ire', 'Ire', '1 joueur', 'Solitaire logique sur le plateau hexagonal : retirez toutes les cibles et capturez l’autre Ire.', ''],
+    ['autore-rompicapi', 'transporte', 'Travessia', '1 ou 2 joueurs, coopératif', 'Le problème de Lucas sur l’hexagone : les pièces claires et foncées échangent leurs places, un coup chacun.', 'travessia'],
+    ['storici-tavolo', 'nim', 'Nim', '2 joueurs ou contre l’ordinateur', 'Le triangle de 15 chevilles : retirez-en autant que vous voulez dans une rangée, à condition qu’elles soient voisines. Celui qui retire la dernière perd.', 'nim'],
+    ['storici-tavolo', 'trappola', 'Trappola', '2 joueurs ou contre l’ordinateur', 'Trois soldats contre un officier : les soldats ne font qu’avancer, l’officier doit leur échapper et atteindre leur pointe.', 'trappola'],
+    ['storici-rompicapi', 'senha', 'Senha 4 Cores', '1 ou 2 joueurs ou contre l’ordinateur', 'Dix-huit pièces de quatre couleurs dans la base carrée, sans que deux pièces de la même couleur se touchent.', 'senha-4-cores'],
+  ];
+  const playIco = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 2.8v18.4c0 .5.5.8 1 .6l15.6-8.9c.5-.3.5-1 0-1.3L5 2.2c-.5-.2-1 .1-1 .6z"/></svg>';
+  const webIco = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M10 8.5v7l6-3.5z" fill="currentColor" stroke="none"/></svg>';
+  for (const [box, slug, name, pl, d, itch] of G) {
+    document.getElementById(box).insertAdjacentHTML('beforeend',
+      `<article class="game" id="g-${slug}">
+        <img src="../../giochi/img/${slug}.png" alt="">
+        <h3>${name}</h3><div class="pl">${pl}</div>
+        <p>${d}</p>
+        <div class="go">${itch ? `<a href="${ITCH}${itch}">${webIco}Jouer dans le navigateur</a>` : ''}<a class="${itch ? 'alt' : ''}" href="${PLAY}">${playIco}Google Play</a></div>
+      </article>`);
+  }
+}
+</script>
+</body>
+</html>
