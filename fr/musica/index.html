@@ -38,6 +38,28 @@ h1,h2{font-weight:800;letter-spacing:-.02em}
 .dark .for{color:var(--soft)}
 .ray{fill:none;stroke:#ff8a3d;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
 @media(max-width:820px){.two{grid-template-columns:minmax(0,1fr)}}
+.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:14px;margin:26px 0 8px}
+.gal figure{margin:0;background:#fff;border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+.gal img{width:100%;height:230px;max-height:230px;object-fit:contain;background:#fff;display:block;padding:8px;box-sizing:border-box}
+.gal figcaption{font-size:13.5px;color:#4a4f57;padding:8px 12px 10px;background:#f4f1ec}
+.pts{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:10px}
+.pts li{padding-left:18px;position:relative;color:var(--soft)}
+.pts li::before{content:"";position:absolute;left:0;top:.6em;width:8px;height:8px;border-radius:50%;background:var(--acc)}
+.pts b{color:var(--on)}
+.copy{margin-top:20px;padding:14px 16px;border:1px solid #ffffff30;border-radius:12px;font-size:14.5px}
+.nda{margin-top:30px;background:#ffffff0d;border:1px solid #ffffff26;border-radius:16px;padding:clamp(18px,2.6vw,30px)}
+.nda h3{color:var(--on);margin-bottom:8px}
+.nda details{margin:14px 0;border-top:1px solid #ffffff26;padding-top:10px}
+.nda summary{cursor:pointer;font-weight:700;color:var(--acc)}
+.nda ol{color:var(--soft);font-size:14.5px;margin:10px 0 0;padding-left:20px;display:grid;gap:6px}
+.nda form{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px;margin-top:14px}
+.nda label{display:grid;gap:4px;font-size:14px;color:var(--soft)}
+.nda input,.nda textarea{font:inherit;padding:10px 12px;border-radius:10px;border:1px solid #ffffff40;background:#1d2126;color:var(--on)}
+.nda .full{grid-column:1/-1}
+.nda .ok{display:flex;gap:10px;align-items:flex-start}
+.nda .ok input{margin-top:4px;accent-color:var(--acc)}
+.nda button{justify-self:start;cursor:pointer;border:0}
+.nda .msg{font-size:14px;color:var(--soft)}
 </style>
 <!--lingue-->
 <link rel="alternate" hreflang="it" href="https://lfrmrc-ux.github.io/musica/">
@@ -59,6 +81,7 @@ h1,h2{font-weight:800;letter-spacing:-.02em}
 <!--/lingue-->
 </head>
 <body>
+<!--appbar--><style>.appbar{background:#2c1a0e;color:#f5e4c8;padding:10px max(5vw,16px);font-size:15px}.appbar .in{max-width:1240px;margin-inline:auto;display:flex;align-items:center;gap:12px 16px;flex-wrap:wrap}.appbar img{width:40px;height:40px;border-radius:10px;flex:none}.appbar p{margin:0;flex:1 1 300px;color:#f5e4c8}.appbar b{color:#ffb35c;margin-right:6px}.appbar a{background:#ff8a3d;color:#1d1108;font-weight:700;text-decoration:none;padding:9px 16px;border-radius:999px;white-space:nowrap;display:inline-flex;gap:8px;align-items:center}.appbar a:hover{background:#ffa25f}</style><aside class="appbar" aria-label="Populus Ludi"><div class="in"><img src="/app-icon.png" alt="" width="40" height="40"><p><b>Nouveau</b>«Populus Ludi — Think ahead» est sur Google Play : 16 jeux pour entraîner l'esprit, gratuits et sans publicité.</p><a href="https://play.google.com/store/apps/details?id=io.github.populusludi.app" rel="noopener"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 2.8v18.4c0 .5.5.8 1 .6l15.6-8.9c.5-.3.5-1 0-1.3L5 2.2c-.5-.2-1 .1-1 .6z"/></svg>Télécharger l'app</a></div></aside><!--/appbar-->
 <header class="top"><div class="in">
   <a class="brand" href="../">MicroBios Co.</a>
   <nav class="themes" aria-label="Thèmes">
@@ -79,7 +102,7 @@ h1,h2{font-weight:800;letter-spacing:-.02em}
         <a class="btn line" href="#design">Design d'instruments</a>
       </div>
       <nav class="idx" aria-label="Sur cette page">
-        <a href="#acustica">Acoustique</a><a href="#caso">Un cas</a><a href="#come">Ma méthode</a><a href="#design">Design</a>
+        <a href="#acustica">Acoustique</a><a href="#caso">Un cas</a><a href="#come">Ma méthode</a><a href="#formazione-musica">Formation</a><a href="#design">Design</a>
       </nav>
     </div>
     <svg class="pic" viewBox="0 0 440 340" role="img" aria-label="Coupe d'une pièce : un rayon sonore part d'un haut-parleur et rebondit entre les murs, des pièges à basses dans les angles et des îlots au plafond">
@@ -138,19 +161,55 @@ h1,h2{font-weight:800;letter-spacing:-.02em}
   </div>
 </section>
 
-<section class="band dark" id="design">
+<section class="band alt" id="formazione-musica">
   <div class="in head" style="margin-bottom:0">
-    <div>
-      <p class="kicker" style="color:var(--acc)">Design d'instruments</p>
-      <h2>Une guitare électrique née d'une forme naturelle</h2>
+    <h2>Formation</h2>
+    <ul class="grid" style="list-style:none;margin:0;padding:0">
+      <li class="card">Cours de perfectionnement en ingénierie appliquée aux instruments de musique, Università Politecnica delle Marche</li>
+      <li class="card">Mémoires sur la conception d'une guitare électrique et sur le traitement acoustique d'une salle de répétition (UNIVPM, 2019, révisés en 2026)</li>
+    </ul>
+  </div>
+</section>
+
+<section class="band dark" id="design">
+  <div class="in">
+    <div class="head" style="margin-bottom:0">
+      <div>
+        <p class="kicker" style="color:var(--acc)">Design d'instruments</p>
+        <h2>Une guitare électrique née d'une forme naturelle</h2>
+      </div>
+      <div>
+        <p>Un projet de design pour une guitare solid-body, né en 2019 comme mémoire du cours de perfectionnement en ingénierie appliquée aux instruments de musique de l'Università Politecnica delle Marche, et révisé en 2026.</p>
+        <ul class="pts"><li><b>L'idée:</b> le corps prend la forme d'une feuille de fougère : la fougère de Barnsley, une figure fractale générée par quatre transformations géométriques simples, en dessine le contour et les nervures.</li><li><b>Du dessin au modèle:</b> croquis au crayon, profil, modèle 3D et fichiers pour le fraisage à commande numérique.</li><li><b>La révision 2026:</b> corps en frêne avec les nervures de la fougère gravées en surface ; masse et centre de gravité calculés : à la sangle, la guitare reste en équilibre et ne pique pas du manche.</li><li><b>L'instrument:</b> six cordes, trois micros simple bobinage, accastillage et mesures d'une solid-body classique.</li></ul>
+        <p class="copy">© 2019 Luis Fernando Marcelino. Le modèle, les dessins et les fichiers 3D sont protégés par le droit d'auteur : ils ne peuvent être reproduits, fabriqués ni utilisés sans autorisation écrite.</p>
+      </div>
     </div>
-    <div>
-      <p>Un projet de design pour une guitare solid-body, développé à l'Université polytechnique des Marches et révisé en 2026 : contour du corps généré par une règle mathématique, masse et centre de gravité calculés, équilibre à la sangle vérifié par le calcul.</p>
-      <p class="for">Je cherche un fabricant ou un atelier de lutherie pour réaliser ensemble le premier prototype. La présentation complète est confidentielle et communiquée sur demande.</p>
-      <a class="btn" href="mailto:lfrmrc@proton.me?subject=%5BDesign%5D%20Progetto%20chitarra">Demander la présentation</a>
+    <div class="gal"><figure><img src="../../musica/img/chitarra-schizzo.jpg" alt="Croquis au crayon du corps de guitare en forme de feuille" loading="lazy" width="1200" height="900"><figcaption>Le croquis au crayon (2019)</figcaption></figure><figure><img src="../../musica/img/chitarra-felce.jpg" alt="La fougère de Barnsley, figure fractale verte" loading="lazy" width="1200" height="900"><figcaption>La fougère de Barnsley, la forme de départ</figcaption></figure><figure><img src="../../musica/img/chitarra-2026.jpg" alt="Rendu 3D de la guitare au corps en frêne avec les nervures de fougère gravées" loading="lazy" width="1200" height="900"><figcaption>Le modèle révisé en 2026, avec les nervures gravées</figcaption></figure><figure><img src="../../musica/img/chitarra-render.jpg" alt="Rendu 3D de la guitare-feuille sur un support" loading="lazy" width="1200" height="900"><figcaption>Rendu du modèle 2019</figcaption></figure></div>
+    <div class="nda" id="riservatezza">
+      <h3>Vous voulez voir le projet complet ?</h3>
+      <p>Je cherche un luthier ou un atelier de lutherie pour réaliser ensemble le premier prototype. La présentation complète (planches, mesures, modèle 3D) est partagée avec ceux qui acceptent l'engagement de confidentialité ci-dessous. Remplissez le formulaire : un e-mail prêt à envoyer s'ouvre, et je réponds avec la présentation.</p>
+      <details><summary>Lire l'engagement de confidentialité</summary><ol><li>Sont confidentielles toutes les informations sur le projet de guitare-feuille de Luis Fernando Marcelino reçues après cette demande : présentation, dessins, mesures, modèles 3D, fichiers de fabrication et toute autre information technique.</li><li>Je ne les utiliserai que pour évaluer une collaboration en vue de la réalisation du prototype ou de l'instrument.</li><li>Je ne les communiquerai pas à des tiers et ne les copierai pas, sauf à mes collaborateurs qui en ont besoin pour la même évaluation et qui sont tenus à la même obligation.</li><li>Tous les droits sur le projet restent à l'auteur : recevoir les informations ne confère aucune licence, et toute fabrication ou utilisation commerciale exige un accord écrit.</li><li>À la demande de l'auteur, je restituerai ou supprimerai les informations et leurs copies.</li><li>L'engagement ne couvre pas les informations déjà publiques ou déjà légitimement en ma possession avant la demande.</li><li>L'engagement vaut cinq ans à compter de la réception des informations. Le droit italien s'applique ; tribunal compétent : Ancône.</li></ol></details>
+      <form id="ndaForm" novalidate>
+        <label>Nom et prénom<input name="nome" required autocomplete="name"></label>
+        <label>Atelier ou entreprise<input name="azienda" autocomplete="organization"></label>
+        <label>E-mail<input name="email" type="email" required autocomplete="email"></label>
+        <label>Téléphone (facultatif)<input name="tel" type="tel" autocomplete="tel"></label>
+        <label class="full">Pourquoi le projet vous intéresse-t-il ?<textarea name="motivo" rows="3"></textarea></label>
+        <label class="full ok"><input type="checkbox" name="accetto" required><span>J'ai lu l'engagement de confidentialité et je l'accepte.</span></label>
+        <button class="btn full" type="submit">Demander la présentation</button>
+        <p class="msg full" id="ndaMsg">Vos données restent dans votre e-mail : le site ne les enregistre pas et ne les transmet à personne.</p>
+      </form>
     </div>
   </div>
 </section>
+<script>
+{const T={"subj": "[Design] Demande de présentation - engagement de confidentialité", "head": "Je demande la présentation complète du projet de guitare-feuille. J'ai lu l'engagement de confidentialité publié sur https://lfrmrc-ux.github.io/fr/musica/#riservatezza et je l'accepte.", "lbl": ["Nom", "Atelier ou entreprise", "E-mail", "Téléphone", "Motif"], "err": "Cochez la case de l'engagement de confidentialité pour continuer."},f=document.getElementById('ndaForm');
+f.addEventListener('submit',e=>{e.preventDefault();
+ if(!f.accetto.checked){document.getElementById('ndaMsg').textContent=T.err;f.accetto.focus();return;}
+ if(!f.reportValidity())return;
+ const v=['nome','azienda','email','tel','motivo'].map((k,i)=>T.lbl[i]+': '+(f[k].value||'-'));
+ location.href='mailto:lfrmrc@proton.me?subject='+encodeURIComponent(T.subj)+'&body='+encodeURIComponent(T.head+'\n\n'+v.join('\n'));});}
+</script>
 
 <footer class="band foot" id="contatti"><div class="in">
   <div>
@@ -161,6 +220,10 @@ h1,h2{font-weight:800;letter-spacing:-.02em}
     <small>Luis Fernando Marcelino · Marches, Italie</small>
   </div>
   <div class="social" aria-label="Suivez-moi"><span>Suivez-moi</span><a href="https://whatsapp.com/channel/0029Vb9EhzC5kg70q8At2Z08" rel="me noopener" target="_blank">Chaîne WhatsApp</a><a href="https://www.facebook.com/profile.php?id=61596018432022" rel="me noopener" target="_blank">Facebook</a><a href="https://www.instagram.com/ferdi_marcelino/" rel="me noopener" target="_blank">Instagram</a><a href="https://www.linkedin.com/in/fernandomarcelino/" rel="me noopener" target="_blank">LinkedIn</a><a href="https://www.youtube.com/@fernandomarcelino147" rel="me noopener" target="_blank">YouTube</a><a href="https://fernando-marcelino.itch.io/" rel="me noopener" target="_blank">Jeux sur itch.io</a></div>
+<!--contatore--><div class="visite" id="gc-box" style="display:none;gap:8px;align-items:baseline;border:1px solid currentColor;border-radius:10px;padding:6px 12px;font-size:14px;opacity:.85"><span>Visites totales</span><b id="gc-tot">–</b></div>
+<script data-goatcounter="https://microbios.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script>fetch("https://microbios.goatcounter.com/counter/TOTAL.json").then(r=>r.ok?r.json():null).then(j=>{if(j&&j.count){document.getElementById("gc-tot").textContent=j.count;document.getElementById("gc-box").style.display="inline-flex"}}).catch(()=>{})</script>
+<!--/contatore-->
 </div></footer>
 
 <script>
