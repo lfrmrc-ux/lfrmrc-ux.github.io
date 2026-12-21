@@ -128,6 +128,7 @@ footer a{color:var(--woodink);font-weight:700}
 <!--/lingue-->
 </head>
 <body>
+<!--appbar--><style>.appbar{background:#2c1a0e;color:#f5e4c8;padding:10px max(5vw,16px);font-size:15px}.appbar .in{max-width:1240px;margin-inline:auto;display:flex;align-items:center;gap:12px 16px;flex-wrap:wrap}.appbar img{width:40px;height:40px;border-radius:10px;flex:none}.appbar p{margin:0;flex:1 1 300px;color:#f5e4c8}.appbar b{color:#ffb35c;margin-right:6px}.appbar a{background:#ff8a3d;color:#1d1108;font-weight:700;text-decoration:none;padding:9px 16px;border-radius:999px;white-space:nowrap;display:inline-flex;gap:8px;align-items:center}.appbar a:hover{background:#ffa25f}</style><aside class="appbar" aria-label="Populus Ludi"><div class="in"><img src="/app-icon.png" alt="" width="40" height="40"><p><b>Novedad</b>«Populus Ludi — Think ahead» está en Google Play: 16 juegos para entrenar la mente, gratis y sin anuncios.</p><a href="https://play.google.com/store/apps/details?id=io.github.populusludi.app" rel="noopener"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 2.8v18.4c0 .5.5.8 1 .6l15.6-8.9c.5-.3.5-1 0-1.3L5 2.2c-.5-.2-1 .1-1 .6z"/></svg>Descarga la app</a></div></aside><!--/appbar-->
 <nav aria-label="Temas">
   <div class="in">
     <b><a href="../">MicroBios Co.</a></b>
@@ -149,7 +150,7 @@ footer a{color:var(--woodink);font-weight:700}
         <a class="btn red" href="https://play.google.com/store/apps/details?id=io.github.populusludi.app"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 2.8v18.4c0 .5.5.8 1 .6l15.6-8.9c.5-.3.5-1 0-1.3L5 2.2c-.5-.2-1 .1-1 .6z"/></svg>La app en Google Play</a>
         <a class="btn line" href="#scuole">Talleres para las escuelas</a>
       </div>
-      <nav class="idx" aria-label="En esta página" style="position:static;background:none;border:0;padding:0"><a href="#autore">Juegos de autor</a><a href="#storici">Juegos históricos</a><a href="#scuole">Para las escuelas</a><a href="#contatti">Contacto</a></nav>
+      <nav class="idx" aria-label="En esta página" style="position:static;background:none;border:0;padding:0"><a href="#autore">Juegos de autor</a><a href="#designer">El autor</a><a href="#storici">Juegos históricos</a><a href="#scuole">Para las escuelas</a><a href="#contatti">Contacto</a></nav>
       <div class="facts">
         <div><strong>16</strong>juegos</div>
         <div><strong>4</strong>idiomas</div>
@@ -181,6 +182,20 @@ footer a{color:var(--woodink);font-weight:700}
     <div class="grid" id="autore-tavolo"></div>
     <div class="kind">Rompecabezas <small>3 juegos</small></div>
     <div class="grid" id="autore-rompicapi"></div>
+  </div>
+</section>
+
+<section class="band" id="designer">
+  <div class="in">
+    <div class="head">
+      <h2>El autor de los juegos</h2>
+      <p>Luis Fernando Marcelino inventa juegos abstractos desde sus años en Brasil: reglas sencillas, muchas estrategias posibles.</p>
+    </div>
+    <div class="levels">
+      <div><h3>Finalista del Premio Archimede</h3><p>Venecia, 2008: «Giro» entre los finalistas del <a href="https://www.studiogiochi.com/en/?p=9972">Premio Archimede</a>, el concurso para inventores de juegos de mesa organizado por Studiogiochi.</p></div>
+      <div><h3>Siete juegos de autor</h3><p>Esparta, Metamorphose, Delta, Giro, Ire, Travessia y Senha: ideados por él, todos en la app para el móvil.</p></div>
+      <div><h3>En Google Play</h3><p>Desde diciembre de 2026 la app gratuita Populus Ludi — Think ahead reúne 16 juegos, de autor e históricos.</p></div>
+    </div>
   </div>
 </section>
 
@@ -226,6 +241,10 @@ footer a{color:var(--woodink);font-weight:700}
   <div class="in">
     <div>Juegos Populus Ludi: juegos de autor de Luis Fernando Marcelino y juegos históricos · Escribe a <a href="mailto:lfrmrc@proton.me?subject=%5BGiochi%5D%20Informazioni">lfrmrc@proton.me</a></div>
     <div class="social" aria-label="Sígueme"><span>Sígueme</span><a href="https://whatsapp.com/channel/0029Vb9EhzC5kg70q8At2Z08" rel="me noopener" target="_blank">Canal de WhatsApp</a><a href="https://www.facebook.com/profile.php?id=61596018432022" rel="me noopener" target="_blank">Facebook</a><a href="https://www.instagram.com/ferdi_marcelino/" rel="me noopener" target="_blank">Instagram</a><a href="https://www.linkedin.com/in/fernandomarcelino/" rel="me noopener" target="_blank">LinkedIn</a><a href="https://www.youtube.com/@fernandomarcelino147" rel="me noopener" target="_blank">YouTube</a><a href="https://fernando-marcelino.itch.io/" rel="me noopener" target="_blank">Juegos en itch.io</a></div>
+<!--contatore--><div class="visite" id="gc-box" style="display:none;gap:8px;align-items:baseline;border:1px solid currentColor;border-radius:10px;padding:6px 12px;font-size:14px;opacity:.85"><span>Visitas totales</span><b id="gc-tot">–</b></div>
+<script data-goatcounter="https://microbios.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script>fetch("https://microbios.goatcounter.com/counter/TOTAL.json").then(r=>r.ok?r.json():null).then(j=>{if(j&&j.count){document.getElementById("gc-tot").textContent=j.count;document.getElementById("gc-box").style.display="inline-flex"}}).catch(()=>{})</script>
+<!--/contatore-->
 </div>
 </footer>
 
