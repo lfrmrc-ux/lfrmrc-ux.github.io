@@ -38,6 +38,8 @@ h1,h2{font-weight:800;letter-spacing:-.02em}
 .school p{color:var(--soft)}
 @media(max-width:900px){.cycle{grid-template-columns:repeat(2,minmax(0,1fr))}.two,.school{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:480px){.cycle,.kolb{grid-template-columns:repeat(2,minmax(0,1fr))}.cycle{grid-template-columns:minmax(0,1fr)}}
+.aree{list-style:none;margin:10px 0 4px;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.aree li{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-weight:600;font-size:.95em}
 </style>
 <!--lingue-->
 <link rel="alternate" hreflang="it" href="https://lfrmrc-ux.github.io/formazione/">
@@ -106,10 +108,12 @@ h1,h2{font-weight:800;letter-spacing:-.02em}
     <div>
       <h2>Formazione aziendale: corsi progettati su misura</h2>
       <p style="margin-top:16px">Progetto corsi completi per enti di formazione, consulenti e aziende: obiettivi, scaletta a tempi, attività, dispense, materiali per il formatore. La teoria nasce dall'esperienza, secondo il ciclo di Kolb.</p>
+      <h3 style="margin-top:18px">Aree di intervento principali</h3>
+      <ul class="aree"><li>Problem solving</li><li>Decision making</li><li>Team building</li><li>Your Mind at Work</li><li>Comunicazione efficace</li><li>Project management</li><li>AI management</li><li>Pianificazione strategica</li><li>Training design</li></ul>
       <div class="kolb" aria-label="Il ciclo di Kolb in quattro passi">
         <div>Fare<small>l'esperienza</small></div><div>Osservare<small>cosa è successo</small></div><div>Capire<small>il concetto</small></div><div>Applicare<small>al lavoro</small></div>
       </div>
-      <p class="for">Per: enti di formazione, formatori, uffici del personale. Temi: team building, problem solving, comunicazione, autopubblicazione.</p>
+      <p class="for">Per: enti di formazione, formatori, uffici del personale.</p>
       <p style="margin-top:18px"><a class="btn" href="mailto:lfrmrc@proton.me?subject=%5BFormazione%5D%20Progettazione%20di%20un%20corso">Parliamo del tuo corso</a></p>
     </div>
     <div class="card">
@@ -156,6 +160,10 @@ h1,h2{font-weight:800;letter-spacing:-.02em}
     <small>Luis Fernando Marcelino · Marche, Italia</small>
   </div>
   <div class="social" aria-label="Seguimi"><span>Seguimi</span><a href="https://whatsapp.com/channel/0029Vb9EhzC5kg70q8At2Z08" rel="me noopener" target="_blank">Canale WhatsApp</a><a href="https://www.facebook.com/profile.php?id=61596018432022" rel="me noopener" target="_blank">Facebook</a><a href="https://www.instagram.com/ferdi_marcelino/" rel="me noopener" target="_blank">Instagram</a><a href="https://www.linkedin.com/in/fernandomarcelino/" rel="me noopener" target="_blank">LinkedIn</a><a href="https://www.youtube.com/@fernandomarcelino147" rel="me noopener" target="_blank">YouTube</a><a href="https://fernando-marcelino.itch.io/" rel="me noopener" target="_blank">Giochi su itch.io</a></div>
+<!--contatore--><div class="visite" id="gc-box" style="display:none;gap:8px;align-items:baseline;border:1px solid currentColor;border-radius:10px;padding:6px 12px;font-size:14px;opacity:.85"><span>Visite totali</span><b id="gc-tot">–</b></div>
+<script data-goatcounter="https://microbios.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script>fetch("https://microbios.goatcounter.com/counter/TOTAL.json").then(r=>r.ok?r.json():null).then(j=>{if(j&&j.count){document.getElementById("gc-tot").textContent=j.count;document.getElementById("gc-box").style.display="inline-flex"}}).catch(()=>{})</script>
+<!--/contatore-->
 </div></footer>
 
 <script>
