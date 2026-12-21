@@ -38,6 +38,8 @@ h1,h2{font-weight:800;letter-spacing:-.02em}
 .school p{color:var(--soft)}
 @media(max-width:900px){.cycle{grid-template-columns:repeat(2,minmax(0,1fr))}.two,.school{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:480px){.cycle,.kolb{grid-template-columns:repeat(2,minmax(0,1fr))}.cycle{grid-template-columns:minmax(0,1fr)}}
+.aree{list-style:none;margin:10px 0 4px;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.aree li{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-weight:600;font-size:.95em}
 </style>
 <!--lingue-->
 <link rel="alternate" hreflang="it" href="https://lfrmrc-ux.github.io/formazione/">
@@ -59,6 +61,7 @@ h1,h2{font-weight:800;letter-spacing:-.02em}
 <!--/lingue-->
 </head>
 <body>
+<!--appbar--><style>.appbar{background:#2c1a0e;color:#f5e4c8;padding:10px max(5vw,16px);font-size:15px}.appbar .in{max-width:1240px;margin-inline:auto;display:flex;align-items:center;gap:12px 16px;flex-wrap:wrap}.appbar img{width:40px;height:40px;border-radius:10px;flex:none}.appbar p{margin:0;flex:1 1 300px;color:#f5e4c8}.appbar b{color:#ffb35c;margin-right:6px}.appbar a{background:#ff8a3d;color:#1d1108;font-weight:700;text-decoration:none;padding:9px 16px;border-radius:999px;white-space:nowrap;display:inline-flex;gap:8px;align-items:center}.appbar a:hover{background:#ffa25f}</style><aside class="appbar" aria-label="Populus Ludi"><div class="in"><img src="/app-icon.png" alt="" width="40" height="40"><p><b>Nouveau</b>«Populus Ludi — Think ahead» est sur Google Play : 16 jeux pour entraîner l'esprit, gratuits et sans publicité.</p><a href="https://play.google.com/store/apps/details?id=io.github.populusludi.app" rel="noopener"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 2.8v18.4c0 .5.5.8 1 .6l15.6-8.9c.5-.3.5-1 0-1.3L5 2.2c-.5-.2-1 .1-1 .6z"/></svg>Télécharger l'app</a></div></aside><!--/appbar-->
 <header class="top"><div class="in">
   <a class="brand" href="../">MicroBios Co.</a>
   <nav class="themes" aria-label="Thèmes">
@@ -106,10 +109,12 @@ h1,h2{font-weight:800;letter-spacing:-.02em}
     <div>
       <h2>Formation en entreprise : des cours conçus sur mesure</h2>
       <p style="margin-top:16px">Je conçois des formations complètes pour les organismes de formation, les consultants et les entreprises : objectifs, déroulé minuté, activités, supports, matériel pour le formateur. La théorie naît de l'expérience, selon le cycle de Kolb.</p>
+      <h3 style="margin-top:18px">Principaux domaines d'intervention</h3>
+      <ul class="aree"><li>Problem solving</li><li>Prise de décision</li><li>Team building</li><li>Your Mind at Work</li><li>Communication efficace</li><li>Gestion de projet</li><li>AI management</li><li>Planification stratégique</li><li>Training design</li></ul>
       <div class="kolb" aria-label="Le cycle de Kolb en quatre étapes">
         <div>Faire<small>l'expérience</small></div><div>Observer<small>ce qui s'est passé</small></div><div>Comprendre<small>le concept</small></div><div>Appliquer<small>au travail</small></div>
       </div>
-      <p class="for">Pour : organismes de formation, formateurs, services du personnel. Thèmes : team building, résolution de problèmes, communication, autoédition.</p>
+      <p class="for">Pour : organismes de formation, formateurs, services du personnel.</p>
       <p style="margin-top:18px"><a class="btn" href="mailto:lfrmrc@proton.me?subject=%5BFormazione%5D%20Progettazione%20di%20un%20corso">Parlons de votre formation</a></p>
     </div>
     <div class="card">
@@ -138,6 +143,11 @@ h1,h2{font-weight:800;letter-spacing:-.02em}
       <li class="card">Formateur dans des projets européens Jeunesse en action et Erasmus+ (2011–2015), avec un profil sur <a href="https://trainers.salto-youth.net/luis-fernando-marcelino/">SALTO-Youth Trainers Online</a></li>
       <li class="card">Tuteur du module PON FSE+ « Matematicando » (projet scolaire financé par l'UE), IC Federico II de Jesi, 2026</li>
       <li class="card">Master ASVI en gestion de projet pour la coopération internationale, 1050 heures</li>
+      <li class="card">Ancien président de Ciranda APS (2014–2016), chef de file d'un projet Erasmus+ de mobilité des jeunes</li>
+      <li class="card">Enseignant universitaire de portugais à la SSML, École supérieure pour médiateurs linguistiques d'Ancône, 2013–2016</li>
+      <li class="card">Enseignant de mathématiques, d'économie et de droit pour le lycée, association FCS de Jesi, 2025</li>
+      <li class="card">Enseignant de l'alternative à l'enseignement de la religion catholique, école primaire Dante Alighieri de Falconara Marittima, année scolaire 2026/27</li>
+      <li class="card">Cours supérieur de technologie en gestion des ressources humaines, Centro Universitário Jorge Amado (Brésil)</li>
     </ul>
   </div>
 </section>
@@ -151,6 +161,10 @@ h1,h2{font-weight:800;letter-spacing:-.02em}
     <small>Luis Fernando Marcelino · Marches, Italie</small>
   </div>
   <div class="social" aria-label="Suivez-moi"><span>Suivez-moi</span><a href="https://whatsapp.com/channel/0029Vb9EhzC5kg70q8At2Z08" rel="me noopener" target="_blank">Chaîne WhatsApp</a><a href="https://www.facebook.com/profile.php?id=61596018432022" rel="me noopener" target="_blank">Facebook</a><a href="https://www.instagram.com/ferdi_marcelino/" rel="me noopener" target="_blank">Instagram</a><a href="https://www.linkedin.com/in/fernandomarcelino/" rel="me noopener" target="_blank">LinkedIn</a><a href="https://www.youtube.com/@fernandomarcelino147" rel="me noopener" target="_blank">YouTube</a><a href="https://fernando-marcelino.itch.io/" rel="me noopener" target="_blank">Jeux sur itch.io</a></div>
+<!--contatore--><div class="visite" id="gc-box" style="display:none;gap:8px;align-items:baseline;border:1px solid currentColor;border-radius:10px;padding:6px 12px;font-size:14px;opacity:.85"><span>Visites totales</span><b id="gc-tot">–</b></div>
+<script data-goatcounter="https://microbios.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script>fetch("https://microbios.goatcounter.com/counter/TOTAL.json").then(r=>r.ok?r.json():null).then(j=>{if(j&&j.count){document.getElementById("gc-tot").textContent=j.count;document.getElementById("gc-box").style.display="inline-flex"}}).catch(()=>{})</script>
+<!--/contatore-->
 </div></footer>
 
 <script>
