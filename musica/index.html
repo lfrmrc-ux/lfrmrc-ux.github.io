@@ -38,6 +38,28 @@ h1,h2{font-weight:800;letter-spacing:-.02em}
 .dark .for{color:var(--soft)}
 .ray{fill:none;stroke:#ff8a3d;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
 @media(max-width:820px){.two{grid-template-columns:minmax(0,1fr)}}
+.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:14px;margin:26px 0 8px}
+.gal figure{margin:0;background:#fff;border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+.gal img{width:100%;height:230px;max-height:230px;object-fit:contain;background:#fff;display:block;padding:8px;box-sizing:border-box}
+.gal figcaption{font-size:13.5px;color:#4a4f57;padding:8px 12px 10px;background:#f4f1ec}
+.pts{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:10px}
+.pts li{padding-left:18px;position:relative;color:var(--soft)}
+.pts li::before{content:"";position:absolute;left:0;top:.6em;width:8px;height:8px;border-radius:50%;background:var(--acc)}
+.pts b{color:var(--on)}
+.copy{margin-top:20px;padding:14px 16px;border:1px solid #ffffff30;border-radius:12px;font-size:14.5px}
+.nda{margin-top:30px;background:#ffffff0d;border:1px solid #ffffff26;border-radius:16px;padding:clamp(18px,2.6vw,30px)}
+.nda h3{color:var(--on);margin-bottom:8px}
+.nda details{margin:14px 0;border-top:1px solid #ffffff26;padding-top:10px}
+.nda summary{cursor:pointer;font-weight:700;color:var(--acc)}
+.nda ol{color:var(--soft);font-size:14.5px;margin:10px 0 0;padding-left:20px;display:grid;gap:6px}
+.nda form{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px;margin-top:14px}
+.nda label{display:grid;gap:4px;font-size:14px;color:var(--soft)}
+.nda input,.nda textarea{font:inherit;padding:10px 12px;border-radius:10px;border:1px solid #ffffff40;background:#1d2126;color:var(--on)}
+.nda .full{grid-column:1/-1}
+.nda .ok{display:flex;gap:10px;align-items:flex-start}
+.nda .ok input{margin-top:4px;accent-color:var(--acc)}
+.nda button{justify-self:start;cursor:pointer;border:0}
+.nda .msg{font-size:14px;color:var(--soft)}
 </style>
 <!--lingue-->
 <link rel="alternate" hreflang="it" href="https://lfrmrc-ux.github.io/musica/">
@@ -149,18 +171,44 @@ h1,h2{font-weight:800;letter-spacing:-.02em}
 </section>
 
 <section class="band dark" id="design">
-  <div class="in head" style="margin-bottom:0">
-    <div>
-      <p class="kicker" style="color:var(--acc)">Design di strumenti</p>
-      <h2>Una chitarra elettrica nata da una forma naturale</h2>
+  <div class="in">
+    <div class="head" style="margin-bottom:0">
+      <div>
+        <p class="kicker" style="color:var(--acc)">Design di strumenti</p>
+        <h2>Una chitarra elettrica nata da una forma naturale</h2>
+      </div>
+      <div>
+        <p>Un progetto di design per una chitarra solid-body, nato nel 2019 come tesi del Corso di perfezionamento in Ingegneria applicata agli strumenti musicali dell'Università Politecnica delle Marche e rivisto nel 2026.</p>
+        <ul class="pts"><li><b>L'idea:</b> il corpo prende la forma di una foglia di felce: la felce di Barnsley, una figura frattale generata da quattro semplici trasformazioni geometriche, disegna il contorno e le nervature.</li><li><b>Dal disegno al modello:</b> schizzo a matita, profilo, modello 3D e file per la fresatura a controllo numerico.</li><li><b>La revisione 2026:</b> corpo in frassino con le nervature della felce incise a vista; massa e baricentro calcolati, così in tracolla la chitarra resta in equilibrio e non cade sul manico.</li><li><b>Lo strumento:</b> sei corde, tre pickup single-coil, meccanica e misure di una solid-body classica.</li></ul>
+        <p class="copy">© 2019 Luis Fernando Marcelino. Il modello, i disegni e i file 3D sono protetti dal diritto d'autore: non possono essere riprodotti, prodotti o usati senza autorizzazione scritta.</p>
+      </div>
     </div>
-    <div>
-      <p>Un progetto di design per una chitarra solid-body, sviluppato all'Università Politecnica delle Marche e rivisto nel 2026: contorno del corpo generato da una regola matematica, massa e baricentro calcolati, bilanciamento in tracolla verificato con il calcolo.</p>
-      <p class="for">Cerco un costruttore o un laboratorio di liuteria per realizzare insieme il primo prototipo. La presentazione completa è riservata e si condivide su richiesta.</p>
-      <a class="btn" href="mailto:lfrmrc@proton.me?subject=%5BDesign%5D%20Progetto%20chitarra">Chiedi la presentazione</a>
+    <div class="gal"><figure><img src="img/chitarra-schizzo.jpg" alt="Schizzo a matita del corpo della chitarra a forma di foglia" loading="lazy" width="1200" height="900"><figcaption>Lo schizzo a matita (2019)</figcaption></figure><figure><img src="img/chitarra-felce.jpg" alt="La felce di Barnsley, figura frattale verde" loading="lazy" width="1200" height="900"><figcaption>La felce di Barnsley, la forma di partenza</figcaption></figure><figure><img src="img/chitarra-2026.jpg" alt="Render 3D della chitarra con il corpo in frassino e le nervature di felce incise" loading="lazy" width="1200" height="900"><figcaption>Il modello rivisto nel 2026, con le nervature incise</figcaption></figure><figure><img src="img/chitarra-render.jpg" alt="Render 3D della chitarra a foglia su un supporto" loading="lazy" width="1200" height="900"><figcaption>Render del modello 2019</figcaption></figure></div>
+    <div class="nda" id="riservatezza">
+      <h3>Vuoi vedere il progetto completo?</h3>
+      <p>Cerco un costruttore o un laboratorio di liuteria per realizzare insieme il primo prototipo. La presentazione completa (tavole, misure, modello 3D) si condivide con chi accetta l'impegno di riservatezza qui sotto. Compila il modulo: si apre un'email già pronta da inviare, e rispondo con la presentazione.</p>
+      <details><summary>Leggi l'impegno di riservatezza</summary><ol><li>Sono riservate tutte le informazioni sul progetto della chitarra a foglia di Luis Fernando Marcelino ricevute dopo questa richiesta: presentazione, disegni, misure, modelli 3D, file di lavorazione e ogni altra informazione tecnica.</li><li>Le userò solo per valutare una collaborazione per la realizzazione del prototipo o dello strumento.</li><li>Non le comunicherò a terzi e non le copierò, salvo ai miei collaboratori che ne abbiano bisogno per la stessa valutazione e che siano tenuti allo stesso obbligo.</li><li>Tutti i diritti sul progetto restano all'autore: ricevere le informazioni non dà alcuna licenza, e qualsiasi produzione o uso commerciale richiede un accordo scritto.</li><li>Su richiesta dell'autore restituirò o cancellerò le informazioni e le loro copie.</li><li>L'impegno non riguarda le informazioni già pubbliche o già in mio legittimo possesso prima della richiesta.</li><li>L'impegno vale cinque anni dalla ricezione delle informazioni. Si applica la legge italiana; foro competente: Ancona.</li></ol></details>
+      <form id="ndaForm" novalidate>
+        <label>Nome e cognome<input name="nome" required autocomplete="name"></label>
+        <label>Laboratorio o azienda<input name="azienda" autocomplete="organization"></label>
+        <label>Email<input name="email" type="email" required autocomplete="email"></label>
+        <label>Telefono (facoltativo)<input name="tel" type="tel" autocomplete="tel"></label>
+        <label class="full">Perché ti interessa il progetto?<textarea name="motivo" rows="3"></textarea></label>
+        <label class="full ok"><input type="checkbox" name="accetto" required><span>Ho letto l'impegno di riservatezza e lo accetto.</span></label>
+        <button class="btn full" type="submit">Richiedi la presentazione</button>
+        <p class="msg full" id="ndaMsg">I dati restano nella tua email: il sito non li salva né li invia ad altri.</p>
+      </form>
     </div>
   </div>
 </section>
+<script>
+{const T={"subj": "[Design] Richiesta presentazione - impegno di riservatezza", "head": "Chiedo la presentazione completa del progetto della chitarra a foglia. Ho letto l'impegno di riservatezza pubblicato su https://lfrmrc-ux.github.io/musica/#riservatezza e lo accetto.", "lbl": ["Nome e cognome", "Laboratorio o azienda", "Email", "Telefono", "Motivo"], "err": "Spunta la casella dell'impegno di riservatezza per continuare."},f=document.getElementById('ndaForm');
+f.addEventListener('submit',e=>{e.preventDefault();
+ if(!f.accetto.checked){document.getElementById('ndaMsg').textContent=T.err;f.accetto.focus();return;}
+ if(!f.reportValidity())return;
+ const v=['nome','azienda','email','tel','motivo'].map((k,i)=>T.lbl[i]+': '+(f[k].value||'-'));
+ location.href='mailto:lfrmrc@proton.me?subject='+encodeURIComponent(T.subj)+'&body='+encodeURIComponent(T.head+'\n\n'+v.join('\n'));});}
+</script>
 
 <footer class="band foot" id="contatti"><div class="in">
   <div>
@@ -171,6 +219,10 @@ h1,h2{font-weight:800;letter-spacing:-.02em}
     <small>Luis Fernando Marcelino · Marche, Italia</small>
   </div>
   <div class="social" aria-label="Seguimi"><span>Seguimi</span><a href="https://whatsapp.com/channel/0029Vb9EhzC5kg70q8At2Z08" rel="me noopener" target="_blank">Canale WhatsApp</a><a href="https://www.facebook.com/profile.php?id=61596018432022" rel="me noopener" target="_blank">Facebook</a><a href="https://www.instagram.com/ferdi_marcelino/" rel="me noopener" target="_blank">Instagram</a><a href="https://www.linkedin.com/in/fernandomarcelino/" rel="me noopener" target="_blank">LinkedIn</a><a href="https://www.youtube.com/@fernandomarcelino147" rel="me noopener" target="_blank">YouTube</a><a href="https://fernando-marcelino.itch.io/" rel="me noopener" target="_blank">Giochi su itch.io</a></div>
+<!--contatore--><div class="visite" id="gc-box" style="display:none;gap:8px;align-items:baseline;border:1px solid currentColor;border-radius:10px;padding:6px 12px;font-size:14px;opacity:.85"><span>Visite totali</span><b id="gc-tot">–</b></div>
+<script data-goatcounter="https://microbios.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script>fetch("https://microbios.goatcounter.com/counter/TOTAL.json").then(r=>r.ok?r.json():null).then(j=>{if(j&&j.count){document.getElementById("gc-tot").textContent=j.count;document.getElementById("gc-box").style.display="inline-flex"}}).catch(()=>{})</script>
+<!--/contatore-->
 </div></footer>
 
 <script>
